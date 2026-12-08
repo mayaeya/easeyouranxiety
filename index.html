@@ -354,6 +354,75 @@
     height: 24px;
   }
 }
+    /* MEET OUR TEAM SECTION */
+
+.team-area {
+  background-color: #FFF5F3;
+  width: 100%;
+  padding: 35px 30px;
+  box-sizing: border-box;
+}
+
+.meet-our-team {
+  text-align: center;
+  color: navy;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.meet-team-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Wider team cards */
+
+.meet-team-container .article-box {
+  width: 100%;
+  max-width: 1200px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  margin: 0 auto;
+  background-color: #FFF5F3;
+  min-height: 200px;
+}
+
+.meet-team-container .article-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.meet-team-container .article-text {
+  flex: 1;
+  text-align: left;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .team-area {
+    padding: 25px 15px;
+  }
+
+  .meet-team-container .article-box {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .meet-team-container .article-image {
+    width: 105px;
+    height: 125px;
+  }
+}
   </style>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
@@ -456,10 +525,10 @@
       </p>
     </div>
 
-    <!-- Meet Our Team -->
-<h2 class="meet-our-team">Meet Our Team</h2>
-
-<div class="meet-team-container">
+<!-- Meet Our Team -->
+<section class="team-area">
+  <h2 class="meet-our-team">Meet Our Team</h2>
+  <div class="meet-team-container">
 
   <div class="article-box">
     <img src="images/maya.jpg"
@@ -477,10 +546,11 @@ I’m also the author of <a href="https://www.amazon.co.uk/dp/B0FGW6G374" target
         a book designed to help you slow down and relax through simple creativity. <span class="float-emoji">🎨</span>
       </p>
     </div>
-  </div>
 
-</div>
     
+      </div>
+</section>
+</div> 
     <div class="bottom-footer">
 <p>This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.</p>
 <span>© 2023–<span id="year"></span> Ease Your Anxiety. All rights reserved.</span>
