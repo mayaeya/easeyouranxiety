@@ -1,72 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SEO META TAGS -->
-<title>Therapeutic Coloring Books for Anxiety and Healing – Ease Your Anxiety</title>
-<meta name="title" content="Therapeutic Coloring Books for Anxiety and Healing – Ease Your Anxiety" />
-<meta name="description" content="Discover therapeutic coloring books by Maya Eya, made for emotional healing, anxiety relief, and mindful self-care. Explore 'Happy' and 'From Shadows to Colors' – gentle tools for peace, creativity, and support." />
-<meta name="keywords" content="therapeutic coloring books, coloring books for anxiety, healing through art, mindful coloring, stress relief books, adult coloring for mental health, Maya Eya books, self-help coloring, books for depression, ease your anxiety coloring" />
-<meta name="author" content="Maya Eya, Žiedūnė Hema Kusk, Dovilė Bagdonaitė" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Therapeutic Coloring Books for Anxiety and Healing – Ease Your Anxiety" />
-<meta property="og:description" content="Explore Maya Eya healing coloring books designed to ease anxiety, support self-care, and bring calm through creativity." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Anxiety & Stress Relief Colouring Books | Ease Your Anxiety</title>
+
+    <meta name="description" content="Explore colouring books by Maya Eya, including Happy: Emotional Colouring and From Shadows to Colors. Discover creative activities for quiet moments, relaxation and emotional wellbeing.">
+
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/book">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Anxiety & Stress Relief Colouring Books | Ease Your Anxiety">
+    <meta property="og:description" content="Explore colouring books by Maya Eya, created for creative relaxation and emotional wellbeing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/book">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
 
     <style>
-       body {
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
-            font-size: 14px; 
+            font-size: 14px;
             margin: 0;
             padding: 0;
             background-color: #E6E6FA;
             text-align: center;
         }
-       nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
 
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
+        nav {
+            background-color: navy;
+            padding: 10px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            flex-wrap: nowrap;
+        }
 
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            white-space: nowrap;
+        }
 
-        
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+                font-size: 12px;
+            }
+
+            nav a {
+                padding: 5px 8px;
+            }
+        }
+
         .container {
             width: 80%;
-            margin: auto;
+            margin: 20px auto;
             background: #FFF5F3;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
         }
-        
+
+        .page-intro {
+            margin-bottom: 20px;
+        }
+
+        .page-intro h1 {
+            color: #5D3FD3;
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        .page-intro p {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
         .book-section {
             text-align: center;
             background: white;
@@ -75,54 +106,57 @@ nav a {
             box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
             margin-bottom: 20px;
         }
-        
+
         .book-cover {
             width: 200px;
+            max-width: 100%;
             height: auto;
             border-radius: 10px;
             margin-bottom: 20px;
         }
-        
+
         .book-details {
             max-width: 600px;
             margin: auto;
         }
-        
-        .book-details h1 {
+
+        .book-details h2 {
             color: #5D3FD3;
             font-size: 22px;
             margin-top: 0;
         }
-        
+
         .book-details p {
             color: #333;
             font-size: 14px;
             line-height: 1.6;
         }
-        
+
         .buy-button {
             display: inline-block;
             padding: 12px 20px;
             margin-top: 10px;
             font-size: 18px;
             color: black;
-            background-color:#FFB300;
+            background-color: #FFB300;
             border: none;
             border-radius: 5px;
             text-decoration: none;
         }
-        
+
         .buy-button:hover {
             background-color: #cc338b;
         }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+                padding: 15px;
+            }
+        }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
     <nav>
@@ -130,45 +164,110 @@ nav a {
         <a href="articles.html">Articles</a>
         <a href="stories.html">Stories</a>
         <a href="team.html">Team</a>
-        <a href="book.html">Books</a>
+        <a href="/book">Books</a>
     </nav>
 
-    <div class="container">
-        
+    <main class="container">
+
+        <header class="page-intro">
+            <h1>Colouring Books for Anxiety and Relaxation</h1>
+            <p>
+                Explore colouring books by Maya Eya, combining creativity,
+                reflective writing and colouring for moments of calm and
+                emotional wellbeing.
+            </p>
+        </header>
+
         <!-- Free Book -->
-        <div class="book-section">
-            <img src="images/book-free.png" alt="Book Cover" class="book-cover">
+        <section class="book-section">
+            <img
+                src="images/book-free.png"
+                alt="Cover of Free Mind, a free collection of six colouring pages"
+                class="book-cover"
+                loading="lazy">
+
             <div class="book-details">
-                <h1>Free Mind</h1>
-                <p>Collection of 6 colouring pages from Happy: Emotional Colouring.
-This free book was created for quiet evenings, anxious minds, and peaceful creative moments.
-Slow down, take a breath, and simply enjoy colouring without pressure or rules.</p></p>
-                <a href="https://github.com/mayaeya/easeyouranxiety/raw/main/images/Free%20Mind.pdf" class="buy-button">Your Free Copy</a>
+                <h2>Free Mind</h2>
+
+                <p>
+                    Collection of 6 colouring pages from Happy: Emotional Colouring.
+                    This free book was created for quiet evenings, anxious minds,
+                    and peaceful creative moments. Slow down, take a breath, and
+                    simply enjoy colouring without pressure or rules.
+                </p>
+
+                <a
+                    href="https://github.com/mayaeya/easeyouranxiety/raw/main/images/Free%20Mind.pdf"
+                    class="buy-button">
+                    Download Free Colouring Pages (PDF)
+                </a>
             </div>
-        </div>
-      <!-- First Book -->
-        <div class="book-section">
-            <img src="images/book-cover.png" alt="Book Cover" class="book-cover">
+        </section>
+
+        <!-- First Book -->
+        <section class="book-section">
+            <img
+                src="images/book-cover.png"
+                alt="Cover of Happy: Emotional Colouring by Maya Eya"
+                class="book-cover"
+                loading="lazy">
+
             <div class="book-details">
-                <h1>Happy: Emotional colouring</h1>
-                <p>“Happy” is a gentle self-help and colouring book. It was designed to help you slow down, breathe, and find small moments of peace. Inside, you’ll find emotional support writing, journaling space, simple colouring pages made for quiet relaxation. Perfect for anyone seeking calm, softness, creativity, and a gentler way to care for their mental wellbeing.</p>
-                <a href="https://www.amazon.co.uk/dp/B0FGW6G374" target=_blank" class="buy-button">Buy on Amazon</a>
+                <h2>Happy: Emotional Colouring</h2>
+
+                <p>
+                    Happy is a gentle self-help and colouring book. It was designed
+                    to help you slow down, breathe, and find small moments of peace.
+                    Inside, you’ll find emotional support writing, journaling space,
+                    and simple colouring pages made for quiet relaxation. Perfect
+                    for anyone seeking calm, softness, creativity, and a gentler
+                    way to care for their mental wellbeing.
+                </p>
+
+                <a
+                    href="https://www.amazon.co.uk/dp/B0FGW6G374"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-button">
+                    Buy on Amazon
+                </a>
             </div>
-        </div>
+        </section>
 
         <!-- Second Book -->
-        <div class="book-section">
-            <img src="images/book-cover2.png" alt="Book Cover" class="book-cover">
-            <div class="book-details">
-                <h1>From Shadows to Colors:<br>
-                A Therapeutic Coloring Experience</h1>
-                <p>"From Shadows to Colors" is a healing-focused colouring book that helps manage anxiety and stress through creativity. It starts with simple lines and gradually guides you into mindful drawing. Created from personal experience, it’s an uplifting tool to reconnect with yourself and promote calm and positivity.</p>
-                <a href="https://www.amazon.co.uk/dp/B0FH6WK1L6" target="_blank" class="buy-button">Buy on Amazon</a>
-            </div>
-        </div>
+        <section class="book-section">
+            <img
+                src="images/book-cover2.png"
+                alt="Cover of From Shadows to Colors: A Therapeutic Coloring Experience"
+                class="book-cover"
+                loading="lazy">
 
-    </div>
-    </div> <!-- last container or section -->
+            <div class="book-details">
+                <h2>
+                    From Shadows to Colors:<br>
+                    A Therapeutic Coloring Experience
+                </h2>
+
+                <p>
+                    "From Shadows to Colors" is a healing-focused colouring book
+                    that helps manage anxiety and stress through creativity.
+                    It starts with simple lines and gradually guides you into
+                    mindful drawing. Created from personal experience, it’s an
+                    uplifting tool to reconnect with yourself and promote calm
+                    and positivity.
+                </p>
+
+                <a
+                    href="https://www.amazon.co.uk/dp/B0FH6WK1L6"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="buy-button">
+                    Buy on Amazon
+                </a>
+            </div>
+        </section>
+
+    </main>
 
     <footer style="background-color: navy; color: white; text-align: center; padding: 15px; font-size: 14px;">
         This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.
