@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://easeyouranxiety.co.uk/miami-beach-sun-ocean-peaceful-side" />
 <meta property="og:site_name" content="Ease Your Anxiety" />
 <meta name="robots" content="index, follow">
-    <style>
+  <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -42,6 +42,14 @@ nav a {
     white-space: nowrap; /* Prevents words from breaking */
 }
 
+  .article-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px 0;
+  display: block;
+}
+  
 /* Mobile Fix */
 @media (max-width: 600px) {
     nav {
@@ -52,7 +60,8 @@ nav a {
     nav a {
         padding: 5px 8px; /* Even smaller padding */
     }
-        }
+}
+
         .container {
             width: 80%;
             margin: auto;
@@ -81,6 +90,29 @@ nav a {
         .article-list a:hover {
             background-color: #ddd;
         }
+
+.related-buttons {
+    display: flex;
+    flex-wrap: wrap; /* allows side by side */
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.related-buttons a {
+    display: inline-block;
+    background-color: #f3c6d3; /* soft pink */
+    color: #000;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    border: 1px solid #d89bb0;
+    transition: 0.3s;
+}
+
+.related-buttons a:hover {
+    background-color: #e9aebe; /* slightly darker pink */
+}
     </style>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
@@ -109,7 +141,12 @@ rel="noopener noreferrer">
 alt="View this article on Pinterest" 
 width="28">
 </a></h2>
-    <em>by Maya Eya</em></p>
+    <em>by Maya Eya</em>
+     <br>
+        <small><strong>Photo:</strong> Photographer: Maya Eya · Miami Beach, USA</small></p>
+       <img src="../images/miami-beach.jpg" 
+     alt="beach, bird book, wine, bag, Miami Beach, Florida, USA" 
+     class="article-image">  
 <p>“Oh Miami, Miami.”</p>
 <p><strong>Miami is beautiful, but it is also intense.</strong></p>
 <p>This trip happened before anxiety became part of my life. Back then travelling felt easy. I was travelling solo, something I secretly enjoyed. It was an escape from a busy life, and Miami was exactly what I needed at that time.</p>
