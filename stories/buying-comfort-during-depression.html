@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://easeyouranxiety.co.uk/buying-comfort-during-depression" />
 <meta property="og:site_name" content="Ease Your Anxiety" />
 <meta name="robots" content="index, follow">
-   <style>
+  <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -23,34 +23,37 @@
             background-color: #f4f4f4;
         }
         nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
+            background-color: navy;
+            padding: 10px;
+            width: 100vw;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            flex-wrap: nowrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+        .article-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px 0;
+  display: block;
 }
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+                font-size: 12px;
+            }
+            nav a {
+                padding: 5px 8px;
+            }
         }
         .container {
             width: 80%;
@@ -80,29 +83,6 @@ nav a {
         .article-list a:hover {
             background-color: #ddd;
         }
-
-.related-buttons {
-    display: flex;
-    flex-wrap: wrap; /* allows side by side */
-    gap: 10px;
-    margin-top: 10px;
-}
-
-.related-buttons a {
-    display: inline-block;
-    background-color: #f3c6d3; /* soft pink */
-    color: #000;
-    text-decoration: none;
-    padding: 8px 14px;
-    border-radius: 10px;
-    font-size: 14px;
-    border: 1px solid #d89bb0;
-    transition: 0.3s;
-}
-
-.related-buttons a:hover {
-    background-color: #e9aebe; /* slightly darker pink */
-}
     </style>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
