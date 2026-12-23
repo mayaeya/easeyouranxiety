@@ -5,189 +5,295 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>The Power of Prayer | Maya Eya &amp; Hema Kusk (Žiedūnė)</title>
+    <!-- SEO META TAGS -->
+    <title>The Power of Prayer | Maya Eya & Hema Kusk (Žiedūnė)</title>
 
-    <meta name="description" content="A personal reflection on Christian faith, prayer, and mental well-being, with discussion of books and research on spirituality and mental health.">
-    <meta name="author" content="Maya Eya &amp; Hema Kusk (Žiedūnė)">
+    <meta name="description" content="A personal reflection on Christian faith, prayer and mental wellbeing, with discussion of books exploring spirituality and mental health.">
+    <meta name="author" content="Maya Eya & Hema Kusk (Žiedūnė)">
     <meta name="robots" content="index, follow">
 
-    <meta property="og:title" content="The Power of Prayer">
-    <meta property="og:description" content="A personal reflection on Christian faith, prayer, and mental well-being.">
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/articles/the%20power%20of%20prayer%20by%20maya%20norvile%20&amp;%20hema%20kusk%20(%C5%BEied%C5%ABn%C4%97)">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="The Power of Prayer | Maya Eya & Hema Kusk">
+    <meta property="og:description" content="A personal reflection on Christian faith, prayer and mental wellbeing.">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Ease Your Anxiety">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/articles/the%20power%20of%20prayer%20by%20maya%20norvile%20&amp;%20hema%20kusk%20(%C5%BEied%C5%ABn%C4%97)">
 
+    <!-- PWA -->
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="theme-color" content="#000080">
 
-      <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f4;
-    }
-    nav {
-      background-color: navy;
-      padding: 10px;
-      width: 100vw;
-      box-sizing: border-box;
-      display: flex;
-      justify-content: center;
-      gap: 5px;
-      flex-wrap: nowrap;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      padding: 5px 10px;
-      font-size: 14px;
-      white-space: nowrap;
-    }
-    @media (max-width: 600px) {
-      nav {
-        flex-wrap: wrap;
-        font-size: 12px;
-      }
-      nav a {
-        padding: 5px 8px;
-      }
-    }
-    .container {
-      width: 80%;
-      margin: auto;
-      background: white;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-      margin-top: 20px;
-      text-align: left;
-    }
-    .article-list {
-      text-align: left;
-      max-width: 500px;
-      margin: auto;
-    }
-    .article-list a {
-      display: block;
-      padding: 10px;
-      background: white;
-      margin: 10px 0;
-      border-radius: 5px;
-      box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-      text-decoration: none;
-      color: #333;
-    }
-    .article-list a:hover {
-      background-color: #ddd;
-    }
-  </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #E6E6FA;
+            color: #333;
+        }
+
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .blog-post {
+            line-height: 1.7;
+            color: #333;
+        }
+
+        .blog-post h1 {
+            line-height: 1.4;
+        }
+
+        .research-section {
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .research-section h3 {
+            font-size: 18px;
+            color: #333;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post {
+                font-size: 14px;
+            }
+
+            .blog-post h1 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <a href="../index.html">Home</a>
-    <a href="../articles.html">Articles</a>
-    <a href="../stories.html">Stories</a>
-    <a href="../team.html">Team</a>
-    <a href="../book.html">Books</a>
-  </nav>
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
+    </nav>
 
     <main class="container">
 
         <article class="blog-post">
 
             <h1>The Power of Prayer</h1>
-            <em>by Maya Eya &amp; Žiedūnė Hema Kusk</em>
+
+            <p><em>by Maya Eya & Žiedūnė Hema Kusk</em></p>
 
             <p><strong>“Cast all your anxiety on Him because he cares for you” (1 Peter 5:7).</strong></p>
 
-            <p>Spirituality offers benefits for stress relief and overall mental health. Finding purpose in your life helps you focus on what truly matters, what can reduce stress. 
-                Charles Stanley, in his book Finding Peace, emphasizes that God designed us to have an intimate relationship with Him, characterized by love. This loving relationship provides us with 
-                protection and guidance, underscoring the importance of spirituality in reducing anxiety and stress. Recognizing that you are part of a larger whole, and trusting in God’s plan, 
-                helps you let go of the need to control everything, sharing both burdens and joys. Engaging in spiritual activities fosters relationships and community. 
-                Spiritual people often cope better with stress. This highlights the importance of adding spirituality into daily life for well-being.</p>
+            <p>Spirituality offers benefits for stress relief and overall mental health. Finding purpose in your life helps you focus on what truly matters, which can reduce stress. Charles Stanley, in his book <em>Finding Peace</em>, emphasises that God designed us to have an intimate relationship with Him, characterised by love. This loving relationship provides us with protection and guidance, underscoring the importance of spirituality in reducing anxiety and stress. Recognising that you are part of a larger whole, and trusting in God’s plan, helps you let go of the need to control everything, sharing both burdens and joys. Engaging in spiritual activities fosters relationships and community. Spiritual people often cope better with stress. This highlights the importance of adding spirituality into daily life for wellbeing.</p>
 
-            <p>In this context Stanley points out that anxiety, panic, and fear are natural human responses, designed by God as part of 
-                our built-in warning system. These emotions can prompt us to seek protection or preservation of life. Prayer, then, becomes a tool in managing these feelings. 
-                This perspective is supported in The Healing Power of Prayer by Chester L. Tolson and Harold G. Koenig, where prayer is described as a dialogue with 
-                God that can impact one's emotional and physical well-being. Stanley also reassures us that God never withdraws His presence or love from His children, 
-                further reinforcing the idea that turning to prayer can bring comfort and peace. This is also supported by Joseph Murphy in The Power of Your Subconscious 
-                Mind, who emphasizes that genuine belief and faith, rather than rituals, are what bring positive change. This aligns with the biblical notion that 
-                "Everything is possible for one who believes" (Mk 9:23).</p>
+            <p>In this context, Stanley points out that anxiety, panic, and fear are natural human responses, designed by God as part of our built-in warning system. These emotions can prompt us to seek protection or preservation of life. Prayer, then, becomes a tool in managing these feelings. This perspective is supported in <em>The Healing Power of Prayer</em> by Chester L. Tolson and Harold G. Koenig, where prayer is described as a dialogue with God that can impact one's emotional and physical wellbeing. Stanley also reassures us that God never withdraws His presence or love from His children, further reinforcing the idea that turning to prayer can bring comfort and peace. This is also supported by Joseph Murphy in <em>The Power of Your Subconscious Mind</em>, who emphasises that genuine belief and faith, rather than rituals, are what bring positive change. This aligns with the biblical notion that "Everything is possible for one who believes" (Mk 9:23).</p>
 
-            <p>I (Maya) have always believed in God. As a child, I prayed and helped out in church. My life was at its best during my university years when I had a strong connection with 
-                God through. Everything seemed to fall into place, and prayer provided me with sense of peace and purpose while navigating academic challenges. 
-                This aligns with Stanley’s insight that God will provide for all our needs, no matter how massive they may seem. However, after finishing my studies, 
-                I found myself surrounded by non-religious people, whose influence gradually led me away from my faith. I stopped praying and going to church, and my life became chaotic. 
-                It was only when I began to pray again that I experienced improvement. Stanley advises that when anxiety strikes, we should first ask God to give us 
-                His peace, rather than running to friends who may or may not give good advice. By reconnecting with prayer, I was able to get rid of negative influences from my life and become more confident. 
-                Prayer can realy impact personal well-being. Joseph Murphy emphasizes this idea by stating, 
-                "It is foolish to believe in diseases and things that can harm you. Believe in iron health, prosperity, peace, well-being, and divine providence." 
-                This belief in positive outcomes through faith helped me come back to a better path, demonstrating the transformative power of prayer.</p>
+            <p>I (Maya) have always believed in God. As a child, I prayed and helped out in church. My life was at its best during my university years when I had a strong connection with God. Everything seemed to fall into place, and prayer provided me with a sense of peace and purpose while navigating academic challenges. This aligns with Stanley’s insight that God will provide for all our needs, no matter how massive they may seem. However, after finishing my studies, I found myself surrounded by non-religious people, whose influence gradually led me away from my faith. I stopped praying and going to church, and my life became chaotic. It was only when I began to pray again that I experienced improvement. Stanley advises that when anxiety strikes, we should first ask God to give us His peace, rather than running to friends who may or may not give good advice. By reconnecting with prayer, I was able to get rid of negative influences from my life and become more confident. Prayer can really impact personal wellbeing. Joseph Murphy emphasises this idea by stating, "It is foolish to believe in diseases and things that can harm you. Believe in iron health, prosperity, peace, well-being, and divine providence." This belief in positive outcomes through faith helped me come back to a better path, demonstrating the transformative power of prayer.</p>
 
-            <p>Similarly, my (Hema) experiences with prayer underscore its profound impact on mental and emotional resilience. Throughout my life, prayer has been a source of 
-                immense strength and comfort. As a child, I faced many struggles and hard moments, but my unwavering trust in God helped me navigate those challenging times. 
-                Stanley’s writings remind us that God is not a stern judge waiting to punish us for our mistakes but a loving Father who provides, protects, and sustains us. 
-                This understanding helped me to overcome the fear I once associated with God and instead see Him as a source of eternal good. Prayer provided me with a sense of 
-                peace and hope, even when circumstances seemed insurmountable. My grandmother, who survived two world wars, is a testament to the power of prayer. 
-                Despite the horrors she witnessed, she found strength and resilience through her faith. Her daily prayers were a lifeline, sustaining her through unimaginable hardships. 
-                This personal testimony aligns with Tolson and Koenig’s insights, which highlight that prayer is a vital mechanism for overcoming life's adversities and improving self-esteem. 
-                According to their research, integrating prayer into daily life not only provides emotional support but also fosters a deeper sense of connection and purpose, 
-                leading to significant psychological benefits. Their work underscores how prayer, much like in our personal experiences, plays a crucial role in enhancing overall well-being. 
-                Joseph Murphy also supports this in his teachings, suggesting that "When praying for others, know that your silent inner faith in wholeness, beauty, 
-                and perfection can break negative patterns established in the subconscious mind of others and bring about wonderful results," underscoring the practical benefits of prayer.</p>
+            <p>Similarly, my (Hema) experiences with prayer underscore its profound impact on mental and emotional resilience. Throughout my life, prayer has been a source of immense strength and comfort. As a child, I faced many struggles and hard moments, but my unwavering trust in God helped me navigate those challenging times. Stanley’s writings remind us that God is not a stern judge waiting to punish us for our mistakes but a loving Father who provides, protects, and sustains us. This understanding helped me to overcome the fear I once associated with God and instead see Him as a source of eternal good. Prayer provided me with a sense of peace and hope, even when circumstances seemed insurmountable. My grandmother, who survived two world wars, is a testament to the power of prayer. Despite the horrors she witnessed, she found strength and resilience through her faith. Her daily prayers were a lifeline, sustaining her through unimaginable hardships. This personal testimony aligns with Tolson and Koenig’s insights, which highlight that prayer is a vital mechanism for overcoming life's adversities and improving self-esteem. According to their research, integrating prayer into daily life not only provides emotional support but also fosters a deeper sense of connection and purpose, leading to significant psychological benefits. Their work underscores how prayer, much like in our personal experiences, plays a crucial role in enhancing overall wellbeing. Joseph Murphy also supports this in his teachings, suggesting that "When praying for others, know that your silent inner faith in wholeness, beauty, and perfection can break negative patterns established in the subconscious mind of others and bring about wonderful results," underscoring the practical benefits of prayer.</p>
 
-            <p>Our personal experiences have shown that prayer can be good for mental health. It offers a sense of connection and purpose, 
-                helping us in life difficulties. In moments of stress, turning to prayer can give clarity and reduce anxiety. 
-                Stanley encourages us to make a choice to believe in God more than we believe in our own emotions, and this choice can lead to peace. 
-                Tolson and Koenig recommend incorporating spiritual paintings, an open Bible, a lighted candle, a symbolic cross, or meditative music, 
-                to create an environment for prayer. These elements can makin prayer a more effective tool for managing stress and 
-                improving mental health. Murphy adds that "prayer therapy" can be used effectively by choosing a specific plan, thought, or image. 
-                He writes, "If you remain faithful to your resolution, your prayer will be answered." This can be a powerful in achieving peace. 
-                By incorporating prayer into your daily routine, you can create resource to manage stress and improve your overall mental health. 
-                Through a connection with God, we found a sense of peace, purpose, and happiness. Whether you're deeply religious or simply exploring spirituality, 
-                the power of prayer can be a transformative in your life.</p>
+            <p>Our personal experiences have shown that prayer can be good for mental health. It offers a sense of connection and purpose, helping us in life's difficulties. In moments of stress, turning to prayer can give clarity and reduce anxiety. Stanley encourages us to make a choice to believe in God more than we believe in our own emotions, and this choice can lead to peace. Tolson and Koenig recommend incorporating spiritual paintings, an open Bible, a lighted candle, a symbolic cross, or meditative music to create an environment for prayer. These elements can make prayer a more effective tool for managing stress and improving mental health. Murphy adds that "prayer therapy" can be used effectively by choosing a specific plan, thought, or image. He writes, "If you remain faithful to your resolution, your prayer will be answered." This can be a powerful way to achieve peace. By incorporating prayer into your daily routine, you can create a resource to manage stress and improve your overall mental health. Through a connection with God, we found a sense of peace, purpose, and happiness. Whether you're deeply religious or simply exploring spirituality, the power of prayer can be transformative in your life.</p>
 
-            <p>While spirituality in general provides mental health benefits, prayer, as discussed in Stanley’s work Finding Peace, as well as in Tolson and Koenig’s, and 
-                Murphy's works, offers a unique and personal approach to managing stress. Finding purpose in life helps focus on what truly matters, 
-                which reduces stress. A sense of purpose can lessen loneliness and bring inner peace during tough times.</p>
-            
+            <p>While spirituality in general provides mental health benefits, prayer, as discussed in Stanley’s work <em>Finding Peace</em>, as well as in Tolson and Koenig’s, and Murphy's works, offers a unique and personal approach to managing stress. Finding purpose in life helps focus on what truly matters, which reduces stress. A sense of purpose can lessen loneliness and bring inner peace during tough times.</p>
 
         </article>
 
-        <section class="research-reading" aria-labelledby="research-reading-title">
+        <!-- BOOKS USED IN WRITING THIS ARTICLE -->
+        <section class="research-section" aria-labelledby="research-reading-title">
 
-
-            <h3>Books Used in Writing This Article</h3>
+            <h3 id="research-reading-title">Books Used in Writing This Article</h3>
 
             <ul>
                 <li>
                     <strong>Finding Peace: God’s Promise of a Life Free from Regret, Anxiety, and Fear</strong>
                     by Charles F. Stanley.
                 </li>
+
                 <li>
                     <strong>The Healing Power of Prayer: The Surprising Connection between Prayer and Your Health</strong>
                     by Chester L. Tolson and Harold G. Koenig.
                 </li>
+
                 <li>
                     <strong>The Power of Your Subconscious Mind</strong>
                     by Dr. Joseph Murphy.
                 </li>
             </ul>
 
-          
         </section>
 
     </main>
