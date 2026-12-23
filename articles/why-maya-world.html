@@ -71,14 +71,20 @@
 
         /* TOP ROW */
 
-        .nav-main {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            align-items: center;
-            text-align: center;
-            padding-bottom: 12px;
-            border-bottom: 1px solid rgba(255,255,255,0.3);
-        }
+      .nav-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.nav-home,
+.nav-heading,
+.nav-books {
+    justify-self: auto;
+}
 
         .nav-main a {
             color: white;
