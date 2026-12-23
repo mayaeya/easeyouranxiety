@@ -1,23 +1,48 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
- <!-- SEO META TAGS -->
-<title>Real Mental Health Stories – Ease Your Anxiety</title>
-<meta name="title" content="Real Mental Health Stories – Ease Your Anxiety" />
-<meta name="description" content="Read human-written  real stories of healing, depression, and recovery by people who faced anxiety, emotional struggles, and found strength. Honest, heartfelt, and full of hope. Real photographs taken by people, showing real places, real moments and real people, articles written by human authors, sharing their own thoughts, knowledge and 
-    ideas on mental wellbeing, anxiety, personal growth and mindful living. A quiet, social-media and commercial pressure and advertising free space for new ideas and everyday inspiration." />
-<meta name="keywords" content="mental health stories, healing from depression, anxiety recovery, real mental health journeys, emotional healing, depression experiences, personal growth stories, Maya Eya, ease your anxiety, fighting depression alone, silent struggle, inner strength" />
-<meta name="author" content="Maya Eya, Žiedūnė Hema Kusk, Dovilė Bagdonaitė" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Real Mental Health Stories – Ease Your Anxiety" />
-<meta property="og:description" content="Explore real-life experiences with anxiety, depression, and healing. Honest stories that offer hope, support, and connection." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk/stories" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
+
+  <!-- SEO META TAGS -->
+  <title>Real Mental Health Stories – Ease Your Anxiety</title>
+
+  <meta name="title" content="Real Mental Health Stories – Ease Your Anxiety" />
+
+  <meta name="description" content="Read honest, human-written stories about depression, anxiety, emotional struggles, personal experiences and healing. Real stories, real photographs and personal perspectives from human authors. A quiet space away from social media and advertising." />
+
+  <meta name="keywords" content="mental health stories, healing from depression, anxiety recovery, real mental health journeys, emotional healing, depression experiences, personal growth stories, Maya Eya, Ease Your Anxiety, fighting depression alone, inner strength" />
+
+  <meta name="author" content="Maya Eya, Žiedūnė Hema Kusk, Dovilė Bagdonaitė" />
+
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Real Mental Health Stories – Ease Your Anxiety" />
+
+  <meta property="og:description" content="Explore real-life experiences with anxiety, depression, and healing. Honest stories that offer hope, support, and connection." />
+
+  <meta property="og:type" content="website" />
+
+  <meta property="og:url" content="https://easeyouranxiety.co.uk/stories.html" />
+
+  <meta property="og:site_name" content="Ease Your Anxiety" />
+
+
+  <!-- PWA SETTINGS -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#000080" />
+
 
   <style>
+
+    /* GENERAL PAGE */
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -26,58 +51,184 @@
       text-align: center;
     }
 
+
+    /* TWO-ROW NAVIGATION */
+
     nav {
       background-color: navy;
-      padding: 10px;
-      width: 100vw;
+      width: 100%;
       box-sizing: border-box;
-      display: flex;
-      justify-content: center;
-      gap: 5px;
-      flex-wrap: nowrap;
+      padding: 12px 12px 10px;
     }
 
-    nav a {
+    /* TOP ROW */
+
+    .nav-main {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .nav-main a {
       color: white;
       text-decoration: none;
-      padding: 5px 10px;
       font-size: 14px;
+      font-weight: bold;
       white-space: nowrap;
     }
 
+    .nav-home {
+      justify-self: start;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-home svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .nav-heading {
+      justify-self: center;
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .nav-books {
+      justify-self: end;
+    }
+
+
+    /* CONNECTING LINE */
+
+    .nav-connector {
+      height: 17px;
+      width: 1px;
+      background: white;
+      margin: 0 auto;
+    }
+
+
+    /* CATEGORY LINKS */
+
+    .nav-categories {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+      position: relative;
+      padding-top: 15px;
+    }
+
+    .nav-categories::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12.5%;
+      right: 12.5%;
+      height: 1px;
+      background: white;
+    }
+
+    .nav-categories a {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f3cde5;
+      color: navy;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 9px 2px;
+      border-radius: 8px;
+      white-space: nowrap;
+      box-sizing: border-box;
+    }
+
+    /* SMALL ARROWS */
+
+    .nav-categories a::before {
+      content: "↓";
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 15px;
+      font-weight: normal;
+      height: 17px;
+      line-height: 17px;
+    }
+
+    .nav-categories a:hover {
+      background: #eab8d8;
+    }
+
+
+    /* MOBILE NAVIGATION */
+
     @media (max-width: 600px) {
+
       nav {
-        flex-wrap: wrap;
-        font-size: 12px;
+        padding: 10px 8px;
       }
 
-      nav a {
-        padding: 5px 8px;
+      .nav-main a,
+      .nav-heading {
+        font-size: 13px;
+      }
+
+      .nav-categories {
+        gap: 4px;
+      }
+
+      .nav-categories a {
+        font-size: 11px;
+        padding: 8px 1px;
       }
     }
 
+    @media (max-width: 350px) {
+
+      .nav-categories a {
+        font-size: 10px;
+      }
+    }
+
+
+    /* MAIN CONTAINER */
+
     .container {
       width: 80%;
-      margin: auto;
+      max-width: 900px;
+      box-sizing: border-box;
+      margin: 20px auto;
       background: #FFF5F3;
       padding: 20px;
       border-radius: 10px;
       box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-      margin-top: 20px;
     }
+
+
+    /* SEARCH BOX */
 
     .search-box {
       display: flex;
       justify-content: center;
       position: relative;
-      margin-bottom: 20px;
+      margin: 0 auto 20px;
       width: 100%;
+      max-width: 300px;
     }
 
     .search-box input {
       width: 100%;
-      max-width: 300px;
-      padding: 10px 35px 10px 10px;
+      box-sizing: border-box;
+      padding: 10px 40px 10px 12px;
       border: 1px solid #ccc;
       border-radius: 20px;
       font-size: 16px;
@@ -85,13 +236,16 @@
 
     .search-box .search-icon {
       position: absolute;
-      right: calc(50% - 150px + 10px);
+      right: 12px;
       top: 50%;
       transform: translateY(-50%);
       color: gray;
       font-size: 18px;
       pointer-events: none;
     }
+
+
+    /* STORY LIST */
 
     .article-list {
       text-align: left;
@@ -113,67 +267,234 @@
     .article-list a:hover {
       background-color: #ddd;
     }
+
+
+    /* NO RESULTS MESSAGE */
+
+    #noResults {
+      display: none;
+      color: #555;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+
+    /* MOBILE CONTENT */
+
+    @media (max-width: 600px) {
+
+      .container {
+        width: 92%;
+        padding: 16px;
+      }
+
+    }
+
+
+    /* FOOTER */
+
+    footer {
+      background-color: navy;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 25px;
+    }
+
   </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
+
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <a href="index.html">Home</a>  
-    <a href="articles.html">Articles</a>  
-    <a href="stories.html">Stories</a> 
-    <a href="team.html">Team</a> 
-    <a href="book.html">Books</a>
+  <!-- TWO-ROW NAVIGATION -->
+
+  <nav aria-label="Main navigation">
+
+    <!-- TOP ROW -->
+
+    <div class="nav-main">
+
+      <a href="index.html"
+         class="nav-home"
+         aria-label="Home"
+         title="Home">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+          <path d="m3 10 9-7 9 7"/>
+          <path d="M5 9v12h14V9"/>
+          <path d="M9 21v-7h6v7"/>
+
+        </svg>
+
+      </a>
+
+      <span class="nav-heading">ARTICLES</span>
+
+      <a href="book.html" class="nav-books">
+        BOOKS
+      </a>
+
+    </div>
+
+
+    <!-- CONNECTING LINE -->
+
+    <div class="nav-connector"></div>
+
+
+    <!-- ARTICLE CATEGORIES -->
+
+    <div class="nav-categories">
+
+      <a href="articles.html">Wellbeing</a>
+
+      <a href="men.html">For Men</a>
+
+      <a href="stories.html">Stories</a>
+
+      <a href="travel.html">Travel</a>
+
+    </div>
+
   </nav>
 
+
+  <!-- MAIN CONTENT -->
+
   <div class="container">
+
     <h1>Stories</h1>
 
-    <!-- Search Box -->
+
+    <!-- SEARCH BOX -->
+
     <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search stories..." onkeyup="searchArticles()">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search stories..."
+        aria-label="Search stories"
+        oninput="searchArticles()"
+      >
+
       <span class="search-icon">🔍</span>
+
     </div>
 
-    <!-- Story List -->
+
+    <!-- STORY LIST -->
+
     <div class="article-list" id="articleList">
-      <a href="stories/buying-comfort-during-depression.html">Buying Comfort During Depression</a>
-      <a href="stories/when-my-cat-took-care-of-me.html">When My Cat Took Care of Me🐈‍⬛</a>
-      <a href="stories/Life After Leaving an Abusive Relationship by Maya Eya.html">Life After Leaving an Abusive Relationship</a>
-      <a href="stories/Miami Beach Sun Ocean and the Peaceful Side People Forget by Maya Eya.html">Miami Beach. Sun, Ocean, and the Peaceful Side People Forget</a>
-      <a href="stories/Christmas Scented July by Maya Eya.html">A Christmas-Scented July</a>
-      <a href="stories/Not Lost Just Healing by Maya Norvile.html">Fighting Depression Alone: Part 5 - Not Lost Just Healing</a>
-      <a href="stories/Fighting Depression Alone Part 9 - A Drive to Disaster by Maya Norvile.html">Fighting Depression Alone: Part 4 - A Drive to Disaster</a>
-      <a href="stories/Lonely Christmas by Maya Norvile.html">Lonely Christmas</a>
-      <a href="stories/Finding Freedom in the Power of Voice A Journey from Silence to Strength by Hema Kusk (Žiedūnė).html">Finding Freedom in the Power of Voice</a>
-      <a href="stories/Fighting Depression Alone Part 5 - Acceptance by Maya Norvile.html">Fighting Depression Alone: Part 3 - Acceptance</a>
-      <a href="stories/Fighting Depression Alone Part 2 - A Moment of Understanding by Maya Norvile.html">Fighting Depression Alone: Part 2 - A Moment of Understanding</a>
-      <a href="stories/Fighting Depression Alone Part 1 - How It Feels by Maya Norvile.html">Fighting Depression Alone: Part 1 - How It Feels</a>
+
+      <a href="stories/buying-comfort-during-depression.html">
+        Buying Comfort During Depression
+      </a>
+
+      <a href="stories/when-my-cat-took-care-of-me.html">
+        When My Cat Took Care of Me 🐈‍⬛
+      </a>
+
+      <a href="stories/Life After Leaving an Abusive Relationship by Maya Eya.html">
+        Life After Leaving an Abusive Relationship
+      </a>
+
+      <a href="stories/Christmas Scented July by Maya Eya.html">
+        A Christmas-Scented July
+      </a>
+
+      <a href="stories/Not Lost Just Healing by Maya Norvile.html">
+        Fighting Depression Alone: Part 5 - Not Lost Just Healing
+      </a>
+
+      <a href="stories/Fighting Depression Alone Part 9 - A Drive to Disaster by Maya Norvile.html">
+        Fighting Depression Alone: Part 4 - A Drive to Disaster
+      </a>
+
+      <a href="stories/Lonely Christmas by Maya Norvile.html">
+        Lonely Christmas
+      </a>
+
+      <a href="stories/Finding Freedom in the Power of Voice A Journey from Silence to Strength by Hema Kusk (Žiedūnė).html">
+        Finding Freedom in the Power of Voice
+      </a>
+
+      <a href="stories/Fighting Depression Alone Part 5 - Acceptance by Maya Norvile.html">
+        Fighting Depression Alone: Part 3 - Acceptance
+      </a>
+
+      <a href="stories/Fighting Depression Alone Part 2 - A Moment of Understanding by Maya Norvile.html">
+        Fighting Depression Alone: Part 2 - A Moment of Understanding
+      </a>
+
+      <a href="stories/Fighting Depression Alone Part 1 - How It Feels by Maya Norvile.html">
+        Fighting Depression Alone: Part 1 - How It Feels
+      </a>
+
     </div>
+
+
+    <!-- NO RESULTS MESSAGE -->
+
+    <p id="noResults">
+      No stories found. Try another search.
+    </p>
+
   </div>
 
-  <!-- Search Script -->
+
+  <!-- SEARCH SCRIPT -->
+
   <script>
+
     function searchArticles() {
-      const input = document.getElementById("searchInput").value.toLowerCase();
+
+      const input = document
+        .getElementById("searchInput")
+        .value.toLowerCase()
+        .trim();
+
       const articles = document.querySelectorAll(".article-list a");
 
+      let visibleCount = 0;
+
       articles.forEach(article => {
+
         const text = article.textContent.toLowerCase();
-        article.style.display = text.includes(input) ? "block" : "none";
+
+        const matches = text.includes(input);
+
+        article.style.display = matches ? "block" : "none";
+
+        if (matches) {
+          visibleCount++;
+        }
+
       });
+
+      document.getElementById("noResults").style.display =
+        visibleCount === 0 ? "block" : "none";
+
     }
+
   </script>
 
-  <!-- Footer -->
-  <footer style="background-color: navy; color: white; text-align: center; padding: 15px; font-size: 14px;">
+
+  <!-- FOOTER -->
+
+  <footer>
+
     This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.
+
   </footer>
 
 </body>
