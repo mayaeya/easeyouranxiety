@@ -1,71 +1,215 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- SEO META TAGS -->
-<title>Ease Your Anxiety – Mental Wellbeing, Calm Living & Personal Growth</title>
-<meta name="title" content="Ease Your Anxiety – Mental Wellbeing, Calm Living & Personal Growth" />
-<meta name="description" content="Discover human-written articles, real photographs taken by people, showing real places, real moments and real people, articles written by human authors, sharing their own thoughts, knowledge and 
-    ideas on mental wellbeing, anxiety, personal growth and mindful living. A quiet, social-media and commercial pressure and advertising free space for new ideas and everyday inspiration." />
-<meta name="keywords" content="anxiety support,Mental Wellbeing, Calm Living, Personal Growth, emotional healing, calm space, gentle blog, mental health help, social anxiety, quiet lifestyle, healing anxiety, support for overwhelm, honest mental health space" />
-<meta name="author" content="Maya Eya" />
-<meta property="og:title" content="Ease Your Anxiety – A Calm Space for Healing and Support" />
-<meta property="og:description" content="A quiet, safe space for easing anxiety and finding emotional support. No pressure, no quick fixes – just calm, care, and connection." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
+
+    <!-- SEO META TAGS -->
+    <title>Ease Your Anxiety – Mental Wellbeing, Calm Living & Personal Growth</title>
+
+    <meta name="title" content="Ease Your Anxiety – Mental Wellbeing, Calm Living & Personal Growth" />
+
+    <meta name="description" content="Discover human-written articles, real photographs taken by people, showing real places, real moments and real people, articles written by human authors, sharing their own thoughts, knowledge and ideas on mental wellbeing, anxiety, personal growth and mindful living. A quiet, social-media and commercial pressure and advertising free space for new ideas and everyday inspiration." />
+
+    <meta name="keywords" content="anxiety support, Mental Wellbeing, Calm Living, Personal Growth, emotional healing, calm space, gentle blog, mental health help, social anxiety, quiet lifestyle, healing anxiety, support for overwhelm, honest mental health space" />
+
+    <meta name="author" content="Maya Eya" />
+
+    <meta property="og:title" content="Ease Your Anxiety – A Calm Space for Healing and Support" />
+    <meta property="og:description" content="A quiet, safe space for easing anxiety and finding emotional support. No pressure, no quick fixes – just calm, care, and connection." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://easeyouranxiety.co.uk" />
+    <meta property="og:site_name" content="Ease Your Anxiety" />
+
+    <!-- PWA SETTINGS -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#000080" />
 
     <style>
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
             background-color: #f4f4f4;
         }
-.floating-sparkle {
-    display: inline-block;
-    animation: float 3s ease-in-out infinite;
-    font-size: 1.2em;
-    margin-left: 4px;
-}
 
-@keyframes float {
-    0% { transform: translateY(0); opacity: 1; }
-    50% { transform: translateY(-5px); opacity: 0.8; }
-    100% { transform: translateY(0); opacity: 1; }
-}
+        /* FLOATING SPARKLE */
+
+        .floating-sparkle {
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+            font-size: 1.2em;
+            margin-left: 4px;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(-5px);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* TWO-ROW NAVIGATION */
 
         nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
+            background-color: navy;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px 12px 10px;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
+        /* TOP ROW */
 
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-}
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        /* CONNECTING LINE */
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        /* CATEGORY LINKS */
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+
+        /* SMALL ARROWS */
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        /* MOBILE NAVIGATION */
+
+        @media (max-width: 600px) {
+
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+        }
+
+        @media (max-width: 350px) {
+
+            .nav-categories a {
+                font-size: 10px;
+            }
+        }
+
+        /* MAIN CONTAINER */
 
         .container {
             width: 80%;
@@ -77,11 +221,15 @@ nav a {
             margin-top: 20px;
             text-align: left;
         }
+
+        /* ARTICLE LIST */
+
         .article-list {
             text-align: left;
             max-width: 500px;
             margin: auto;
         }
+
         .article-list a {
             display: block;
             padding: 10px;
@@ -92,50 +240,147 @@ nav a {
             text-decoration: none;
             color: #333;
         }
+
         .article-list a:hover {
             background-color: #ddd;
         }
+
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a>  
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <!-- TWO-ROW NAVIGATION -->
+
+    <nav aria-label="Main navigation">
+
+        <!-- TOP ROW -->
+
+        <div class="nav-main">
+
+            <a href="../index.html"
+               class="nav-home"
+               aria-label="Home"
+               title="Home">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+
+                </svg>
+
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">
+                BOOKS
+            </a>
+
+        </div>
+
+        <!-- CONNECTING LINE -->
+
+        <div class="nav-connector"></div>
+
+        <!-- ARTICLE CATEGORIES -->
+
+        <div class="nav-categories">
+
+            <a href="../articles.html">Wellbeing</a>
+
+            <a href="../men.html">For Men</a>
+
+            <a href="../stories.html">Stories</a>
+
+            <a href="../travel.html">Travel</a>
+
+        </div>
+
     </nav>
+
+
+    <!-- MAIN CONTENT -->
 
     <div class="container">
 
-<div class="blog-post">
-    <!-- ABOUT US SECTION -->
-<div>
-             <small><strong>Home page photo:</strong> Photographer: Maya Eya · Venice, Italy</small>
+        <div class="blog-post">
 
-<p>Ease Your Anxiety is a space for mental wellbeing, calm living, personal growth, new ideas, inspirations and more balanced life. <span class="floating-sparkle">🤍</span> 
-It's not a loud, flashy website with fake positivity or quick-fix advice. 
-Ease Your Anxiety is a space away from social media and advertising telling you need more. Here you can take your time and explore articles from mental wellbeing and personal growth to mindful living and finding beauty in the world around us.</p>
+            <!-- ABOUT US SECTION -->
 
-<p>Behind this space is me, Maya. I created Ease Your Anxiety because I believe that a good life is not about constantly chasing happiness or trying to become someone else. 
-    It's about understanding ourselves and finding our own ways of living well. 
-Over time, Hema and Dovilė joined this space, each bringing their own thoughts and ideas.</p>
+            <div>
 
-<p>Whether you're looking for inspiration or something interesting to read, you're welcome here. Take your time and make yourself at home. <span class="floating-sparkle">✨</span></p>
-    
-<p><strong>P.S.</strong> In a world filled with AI-generated images and content, we want to keep things real. 
-    The photographs shared on Ease Your Anxiety are real photographs taken by people, showing real places, real moments and real people. 
-    Our articles are written by human authors, sharing their own thoughts, knowledge and experiences. 
-    We believe there is something special about human creativity.</p>
-    
-</div>
+                <small>
+                    <strong>Home page photo:</strong>
+                    Photographer: Maya Eya · Venice, Italy
+                </small>
+
+                <p>
+                    Ease Your Anxiety is a space for mental wellbeing,
+                    calm living, personal growth, new ideas, inspirations
+                    and more balanced life.
+                    <span class="floating-sparkle">🤍</span>
+
+                    It's not a loud, flashy website with fake positivity
+                    or quick-fix advice.
+
+                    Ease Your Anxiety is a space away from social media
+                    and advertising telling you need more. Here you can
+                    take your time and explore articles from mental
+                    wellbeing and personal growth to mindful living and
+                    finding beauty in the world around us.
+                </p>
+
+                <p>
+                    Behind this space is me, Maya. I created Ease Your
+                    Anxiety because I believe that a good life is not
+                    about constantly chasing happiness or trying to
+                    become someone else.
+
+                    It's about understanding ourselves and finding
+                    our own ways of living well.
+
+                    Over time, Hema and Dovilė joined this space,
+                    each bringing their own thoughts and ideas.
+                </p>
+
+                <p>
+                    Whether you're looking for inspiration or something
+                    interesting to read, you're welcome here. Take your
+                    time and make yourself at home.
+                    <span class="floating-sparkle">✨</span>
+                </p>
+
+                <p>
+                    <strong>P.S.</strong>
+
+                    In a world filled with AI-generated images and
+                    content, we want to keep things real.
+
+                    The photographs shared on Ease Your Anxiety are
+                    real photographs taken by people, showing real
+                    places, real moments and real people.
+
+                    Our articles are written by human authors, sharing
+                    their own thoughts, knowledge and experiences.
+
+                    We believe there is something special about
+                    human creativity.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </body>
 </html>
