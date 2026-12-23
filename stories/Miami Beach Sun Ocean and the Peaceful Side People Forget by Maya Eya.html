@@ -1,162 +1,311 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SEO META TAGS -->
-<title>Miami Beach: Sun, Ocean, and the Peaceful Side People Forget | Maya Eya</title>
-<meta name="title" content="Miami Beach: Sun, Ocean, and the Peaceful Side People Forget | Maya Eya" />
-<meta name="description" content="A quiet memory from Miami Beach in November — warm sun, ocean waves, peaceful nights, and a simple escape from grey English weather." />
-<meta name="keywords" content="Miami Beach November, Miami Beach travel story, Miami Beach at night, peaceful Miami Beach, Miami travel memory, beach travel blog, Maya Eya travel" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Miami Beach: Sun, Ocean, and the Peaceful Side People Forget" />
-<meta property="og:description" content="A quiet memory from Miami Beach in November — warm nights, ocean waves, and the peaceful side of the city many travellers miss." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk/miami-beach-sun-ocean-peaceful-side" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
-<meta name="robots" content="index, follow">
-  <style>
+
+    <!-- SEO META TAGS -->
+    <title>Miami Beach: Sun, Ocean, and the Peaceful Side People Forget | Maya Eya</title>
+    <meta name="title" content="Miami Beach: Sun, Ocean, and the Peaceful Side People Forget | Maya Eya">
+    <meta name="description" content="A quiet memory from Miami Beach in November — warm sun, ocean waves, peaceful nights, and a simple escape from grey English weather.">
+    <meta name="keywords" content="Miami Beach November, Miami Beach travel story, Miami Beach at night, peaceful Miami Beach, Miami travel memory, beach travel blog, Maya Eya travel">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Miami Beach: Sun, Ocean, and the Peaceful Side People Forget">
+    <meta property="og:description" content="A quiet memory from Miami Beach in November — warm nights, ocean waves, and the peaceful side of the city many travellers miss.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/miami-beach-sun-ocean-peaceful-side">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-  .article-image {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  margin: 20px 0;
-  display: block;
-}
-  
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-}
-
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        /* NAVIGATION */
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
         }
 
-.related-buttons {
-    display: flex;
-    flex-wrap: wrap; /* allows side by side */
-    gap: 10px;
-    margin-top: 10px;
-}
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
 
-.related-buttons a {
-    display: inline-block;
-    background-color: #f3c6d3; /* soft pink */
-    color: #000;
-    text-decoration: none;
-    padding: 8px 14px;
-    border-radius: 10px;
-    font-size: 14px;
-    border: 1px solid #d89bb0;
-    transition: 0.3s;
-}
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
 
-.related-buttons a:hover {
-    background-color: #e9aebe; /* slightly darker pink */
-}
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        /* ARTICLE */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .blog-post {
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            font-size: 28px;
+            line-height: 1.3;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .photo-credit {
+            display: block;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .article-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: block;
+        }
+
+        .pinterest-link img {
+            width: 28px;
+            height: auto;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 23px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
+        }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a> 
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
-    <div class="container">
-<div class="blog-post">
-    <h2>Miami Beach. Sun, Ocean, and the Peaceful Side People Forget ☀️ <a href="https://uk.pinterest.com/pin/1126674031829054612/" 
-target="_blank" 
-rel="noopener noreferrer">
-<img src="../images/pinterest-icon.png" 
-alt="View this article on Pinterest" 
-width="28">
-</a></h2>
-    <em>by Maya Eya</em>
-     <br>
-        <small><strong>Photo:</strong> Photographer: Maya Eya · Miami Beach, USA</small></p>
-       <img src="../images/miami-beach.jpg" 
-     alt="beach, bird book, wine, bag, Miami Beach, Florida, USA" 
-     class="article-image">  
-<p>“Oh Miami, Miami.”</p>
-<p><strong>Miami is beautiful, but it is also intense.</strong></p>
-<p>This trip happened before anxiety became part of my life. Back then travelling felt easy. I was travelling solo, something I secretly enjoyed. It was an escape from a busy life, and Miami was exactly what I needed at that time.</p>
-<p>I stayed in Miami Beach, just a few steps from the beach and Ocean Drive. Every morning the ocean was there, bright and warm, waiting.</p>
-<p>It was November. In England the weather was grey, cold and heavy. Miami felt like walking straight into summer. ☀️</p>
-<p>There was no rush to explore everything. The trip was simple: beach during the day, walks in the evening. Most days were spent on the beach — sun, sand, waves and warm air. Nothing complicated, nothing planned. Just time to relax.</p>
-<p>Evenings were slower. Sometimes I walked along Ocean Drive. It is lively, colourful and loud, full of music, restaurants and people enjoying the night. But most evenings were spent on the beach too.</p>
-<p>At night the beach becomes a completely different place. The noise fades away, the air becomes cooler, and the ocean sounds stronger. Sitting there in the dark, listening to the waves, felt <strong>peaceful and calm.</strong></p>
-<p>Sometimes that is exactly what a holiday should be. Escaping the grey English weather for warm sun and ocean in November felt almost unreal.</p>
-<p>Years later, what I remember is quiet beach at night and the sound of the ocean. For me, Miami will always be warm nights, soft waves, and a quiet beach under the dark sky.</p>
-</div>
+    <!-- ARTICLE CONTENT -->
+    <main class="container">
+        <article class="blog-post">
+
+            <h1>
+                Miami Beach. Sun, Ocean, and the Peaceful Side People Forget ☀️
+                <a href="https://uk.pinterest.com/pin/1126674031829054612/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="pinterest-link">
+                    <img src="../images/pinterest-icon.png"
+                         alt="View this article on Pinterest">
+                </a>
+            </h1>
+
+            <em class="author">by Maya Eya</em>
+
+            <small class="photo-credit">
+                <strong>Photo:</strong> Photographer: Maya Eya · Miami Beach, USA
+            </small>
+
+            <img src="../images/miami-beach.jpg"
+                 alt="Beach, bird, book, wine, bag and coffee at Miami Beach, Florida, USA."
+                 class="article-image">
+
+            <p>“Oh Miami, Miami.”</p>
+
+            <p><strong>Miami is beautiful, but it is also intense.</strong></p>
+
+            <p>This trip happened before anxiety became part of my life. Back then travelling felt easy. I was travelling solo, something I secretly enjoyed. It was an escape from a busy life, and Miami was exactly what I needed at that time.</p>
+
+            <p>I stayed in Miami Beach, just a few steps from the beach and Ocean Drive. Every morning the ocean was there, bright and warm, waiting.</p>
+
+            <p>It was November. In England the weather was grey, cold and heavy. Miami felt like walking straight into summer. ☀️</p>
+
+            <p>There was no rush to explore everything. The trip was simple: beach during the day, walks in the evening. Most days were spent on the beach — sun, sand, waves and warm air. Nothing complicated, nothing planned. Just time to relax.</p>
+
+            <p>Evenings were slower. Sometimes I walked along Ocean Drive. It is lively, colourful and loud, full of music, restaurants and people enjoying the night. But most evenings were spent on the beach too.</p>
+
+            <p>At night the beach becomes a completely different place. The noise fades away, the air becomes cooler, and the ocean sounds stronger. Sitting there in the dark, listening to the waves, felt <strong>peaceful and calm.</strong></p>
+
+            <p>Sometimes that is exactly what a holiday should be. Escaping the grey English weather for warm sun and ocean in November felt almost unreal.</p>
+
+            <p>Years later, what I remember is quiet beach at night and the sound of the ocean. For me, Miami will always be warm nights, soft waves, and a quiet beach under the dark sky.</p>
+
+        </article>
+    </main>
+
 </body>
 </html>
