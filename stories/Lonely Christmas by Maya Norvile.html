@@ -1,130 +1,298 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- SEO META TAGS -->
-    <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- ✅ ADD THIS -->
-<title>Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone | Maya Eya</title>
-<meta name="title" content="Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone | Maya Eya" />
-<meta name="description" content="Experience the quiet magic of a solo Christmas. Maya Eya shares how spending Christmas alone became a peaceful, heartwarming journey of lights, calm, and deep self-love." />
-<meta name="keywords" content="spending Christmas alone, solo holiday, peaceful Christmas, Christmas without family, joyful solitude, self-love at Christmas, mindful Christmas, happy alone at Christmas" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone" />
-<meta property="og:description" content="Maya’s personal story of a peaceful solo Christmas—a gentle reminder that being alone doesn't mean being lonely." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
-   <style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META TAGS -->
+    <title>Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone | Maya Eya</title>
+    <meta name="title" content="Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone | Maya Eya">
+    <meta name="description" content="Experience the quiet magic of a solo Christmas. Maya Eya shares how spending Christmas alone became a peaceful, heartwarming journey of lights, calm, and deep self-love.">
+    <meta name="keywords" content="spending Christmas alone, solo holiday, peaceful Christmas, Christmas without family, joyful solitude, self-love at Christmas, mindful Christmas, happy alone at Christmas">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Lonely Christmas – Finding Peace and Joy in Spending Christmas Alone">
+    <meta property="og:description" content="Maya’s personal story of a peaceful solo Christmas—a gentle reminder that being alone doesn't mean being lonely.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/stories/lonely%20christmas%20by%20maya%20norvile">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/stories/lonely%20christmas%20by%20maya%20norvile">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-            background-color: navy;
-            padding: 10px;
-            width: 100vw;
-            box-sizing: border-box;
-            display: flex;
-            justify-content: center;
-            gap: 5px;
-            flex-wrap: nowrap;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 5px 10px;
-            font-size: 14px;
-            white-space: nowrap;
-        }
-        .article-image {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  margin: 20px 0;
-  display: block;
-}
-        @media (max-width: 600px) {
-            nav {
-                flex-wrap: wrap;
-                font-size: 12px;
-            }
-            nav a {
-                padding: 5px 8px;
-            }
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        /* NAVIGATION */
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        /* ARTICLE */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .blog-post {
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            font-size: 28px;
+            line-height: 1.3;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .photo-credit {
+            display: block;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .article-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 23px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a>  
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
-    <div class="container">
-<div class="blog-post">
-   <h2>Lonely Christmas</h2>
-    <em>by Maya Eya</em>
-    <br>
-        <small><strong>Photo:</strong> Model: Maya Eya · Photographer: Maya Eya · Hotel Holt Bar, Reykjavik, Iceland</small>
-       <img src="../images/lonely-christmas-1.jpeg" 
-     alt="Hotel Holt Bar Lounge, Christmas tree, Drink, Single woman enjoying the drink. Quite Christmas in Reykjavik, Iceland" 
-     class="article-image">   
+    <!-- ARTICLE CONTENT -->
+    <main class="container">
+        <article class="blog-post">
 
-<p>Hema told me: "It is so sad. We are alone during Christmas this year. Everyone in our family is in Lithuania." Hearing this, I thought about my past Christmases and how I spent them.</p>
-<p>I have never been a fan of spending Christmas the way my family did when I was a kid. But I am thankful to my mum, who showed me the Christmas spirit.</p>
-<p>Most of my Christmases, I spent with myself, and it was amazing. I had some Christmas food, watched Christmas movies, and decorated my bedroom with Christmas decorations. Christmas time has always been my favorite time of the year. I never thought I needed someone to make it Christmas. I was okay on my own. I was cheerful and happy with myself on Christmas days. I never felt lonely. I even bought Christmas presents for myself. 🎀</p>
-<p>Christmas Eve always smelled of Christmas candles and mince pies, and the room was filled with Christmas songs. On Christmas Day, I would wake up happy and with a Christmas mood that most people don’t have even when they are with their families. Everything was nice and cheerful. I was with myself. I was happy.</p>
-<p>Now, I am even happier. I have my cat with me. But yes, for others, it is sad to hear that I am on my own for Christmas. But they don’t know. They don’t know so much about me and my life. They don’t know that the times I spent Christmas not alone were mostly when I wasn’t happy and would have rather spent time alone.</p>
-<p>Am I weird? I don’t know. But I know I am okay, even if people think it is not okay. Just let me be happy.</p>
-<p>This year, as Christmas approaches, I find myself reflecting on the joy I’ve always found in my own company. 
-    The twinkling lights, the cozy nights, the smell of pine and cinnamon – these are the things that make Christmas special for me. And now, with my cat by my side, 
-    I feel a sense of peace that many would not understand. The world outside may see it as loneliness, but in my heart, it is a time of warmth and joy. 🔔</p>
-<p>To those who pity me, I wish they could see what I see: the magic in solitude, the beauty in self-reliance. 
-    Christmas is not about the number of people around the table, but the love and happiness that fill the room. And for me, that love is real, even if it comes from within.</p>
-    <p>P.S. I enjoy Christmas alone so much that I even found empty place to go uot and enjoy the festive atmosphere. Who says lonely Christmas can't be wonderful?🎄</p>
-</div>
+            <h1>Lonely Christmas</h1>
+
+            <em class="author">by Maya Eya</em>
+
+            <small class="photo-credit">
+                <strong>Photo:</strong> Model: Maya Eya · Photographer: Maya Eya · Hotel Holt Bar, Reykjavik, Iceland
+            </small>
+
+            <img src="../images/lonely-christmas-1.jpeg"
+                 alt="Hotel Holt Bar Lounge with a Christmas tree, showing Maya enjoying the festive atmosphere in Reykjavik, Iceland."
+                 class="article-image">
+
+            <p>Hema told me: "It is so sad. We are alone during Christmas this year. Everyone in our family is in Lithuania." Hearing this, I thought about my past Christmases and how I spent them.</p>
+
+            <p>I have never been a fan of spending Christmas the way my family did when I was a kid. But I am thankful to my mum, who showed me the Christmas spirit.</p>
+
+            <p>Most of my Christmases, I spent with myself, and it was amazing. I had some Christmas food, watched Christmas movies, and decorated my bedroom with Christmas decorations. Christmas time has always been my favorite time of the year. I never thought I needed someone to make it Christmas. I was okay on my own. I was cheerful and happy with myself on Christmas days. I never felt lonely. I even bought Christmas presents for myself. 🎀</p>
+
+            <p>Christmas Eve always smelled of Christmas candles and mince pies, and the room was filled with Christmas songs. On Christmas Day, I would wake up happy and with a Christmas mood that most people don’t have even when they are with their families. Everything was nice and cheerful. I was with myself. I was happy.</p>
+
+            <p>Now, I am even happier. I have my cat with me. But yes, for others, it is sad to hear that I am on my own for Christmas. But they don’t know. They don’t know so much about me and my life. They don’t know that the times I spent Christmas not alone were mostly when I wasn’t happy and would have rather spent time alone.</p>
+
+            <p>Am I weird? I don’t know. But I know I am okay, even if people think it is not okay. Just let me be happy.</p>
+
+            <p>This year, as Christmas approaches, I find myself reflecting on the joy I’ve always found in my own company.
+                The twinkling lights, the cozy nights, the smell of pine and cinnamon – these are the things that make Christmas special for me. And now, with my cat by my side,
+                I feel a sense of peace that many would not understand. The world outside may see it as loneliness, but in my heart, it is a time of warmth and joy. 🔔</p>
+
+            <p>To those who pity me, I wish they could see what I see: the magic in solitude, the beauty in self-reliance.
+                Christmas is not about the number of people around the table, but the love and happiness that fill the room. And for me, that love is real, even if it comes from within.</p>
+
+            <p>P.S. I enjoy Christmas alone so much that I even found empty place to go out and enjoy the festive atmosphere. Who says lonely Christmas can't be wonderful? 🎄</p>
+
+        </article>
+    </main>
+
 </body>
 </html>
