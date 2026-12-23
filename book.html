@@ -6,17 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
-    <title>Free Printable Colouring Pages & Calming Colouring Books | Ease Your Anxiety | Maya Eya</title>
-    <meta name="description" content="Discover free printable colouring pages for relaxation, creativity and quiet moments. Explore free colouring sheets and calming colouring books by Maya Eya, including Happy: Emotional Colouring and From Shadows to Colors. Explore creativity, relaxation and emotional wellbeing.">
+    <title>Colouring Books & Free Printable Colouring Pages | Ease Your Anxiety | Maya Eya</title>
+
+    <meta name="description" content="Discover free printable colouring pages and colouring books by Maya Eya. Explore Free Mind, Happy: Emotional Colouring and From Shadows to Colors, created for creativity, relaxation and emotional wellbeing.">
+
     <meta name="author" content="Maya Eya">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://easeyouranxiety.co.uk/book">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Colouring Books for Anxiety and Relaxation | Maya Eya">
-    <meta property="og:description" content="Discover colouring books by Maya Eya, created for creativity, relaxation and emotional wellbeing.">
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/book.html">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Colouring Books & Free Printable Colouring Pages | Maya Eya">
+    <meta property="og:description" content="Discover colouring books and free printable colouring pages by Maya Eya, created for creativity, relaxation and emotional wellbeing.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://easeyouranxiety.co.uk/book">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/book.html">
     <meta property="og:site_name" content="Ease Your Anxiety">
 
     <!-- PWA -->
@@ -27,7 +30,11 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="theme-color" content="#000080">
 
+
     <style>
+
+        /* GENERAL PAGE */
+
         body {
             font-family: Arial, sans-serif;
             font-size: 14px;
@@ -37,45 +44,172 @@
             text-align: center;
         }
 
+
+        /* TWO-ROW NAVIGATION */
+
         nav {
             background-color: navy;
-            padding: 10px;
-            width: 100vw;
+            width: 100%;
             box-sizing: border-box;
-            display: flex;
-            justify-content: center;
-            gap: 5px;
-            flex-wrap: nowrap;
+            padding: 12px 12px 10px;
         }
 
-        nav a {
+
+        /* TOP ROW */
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
             color: white;
             text-decoration: none;
-            padding: 5px 10px;
             font-size: 14px;
+            font-weight: bold;
             white-space: nowrap;
         }
 
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+
+        /* CONNECTING LINE */
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+
+        /* CATEGORY LINKS */
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+
+
+        /* SMALL ARROWS */
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+
+        /* MOBILE NAVIGATION */
+
         @media (max-width: 600px) {
+
             nav {
-                flex-wrap: wrap;
-                font-size: 12px;
+                padding: 10px 8px;
             }
 
-            nav a {
-                padding: 5px 8px;
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
             }
         }
 
+        @media (max-width: 350px) {
+
+            .nav-categories a {
+                font-size: 10px;
+            }
+        }
+
+
+        /* MAIN CONTAINER */
+
         .container {
             width: 80%;
-            margin: auto;
+            max-width: 900px;
+            box-sizing: border-box;
+            margin: 20px auto;
             background: #FFF5F3;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
         }
+
+
+        /* PAGE INTRO */
 
         .page-intro {
             text-align: center;
@@ -93,6 +227,9 @@
             font-size: 14px;
             line-height: 1.6;
         }
+
+
+        /* BOOK SECTIONS */
 
         .book-section {
             text-align: center;
@@ -128,11 +265,14 @@
             line-height: 1.6;
         }
 
+
+        /* BUTTONS */
+
         .buy-button {
             display: inline-block;
             padding: 12px 20px;
             margin-top: 10px;
-            font-size: 18px;
+            font-size: 16px;
             color: black;
             background-color: #FFB300;
             border: none;
@@ -143,27 +283,122 @@
         .buy-button:hover {
             background-color: #cc338b;
         }
+
+
+        /* MOBILE CONTENT */
+
+        @media (max-width: 600px) {
+
+            .container {
+                width: 92%;
+                padding: 16px;
+            }
+
+            .book-cover {
+                width: 180px;
+            }
+
+            .buy-button {
+                font-size: 14px;
+                padding: 11px 16px;
+            }
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 25px;
+        }
+
     </style>
 </head>
 
+
 <body>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="articles.html">Articles</a>
-        <a href="stories.html">Stories</a>
-        <a href="team.html">Team</a>
-        <a href="book.html">Books</a>
+
+    <!-- TWO-ROW NAVIGATION -->
+
+    <nav aria-label="Main navigation">
+
+        <!-- TOP ROW -->
+
+        <div class="nav-main">
+
+            <a href="index.html"
+               class="nav-home"
+               aria-label="Home"
+               title="Home">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+
+                </svg>
+
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="book.html" class="nav-books">
+                BOOKS
+            </a>
+
+        </div>
+
+
+        <!-- CONNECTING LINE -->
+
+        <div class="nav-connector"></div>
+
+
+        <!-- ARTICLE CATEGORIES -->
+
+        <div class="nav-categories">
+
+            <a href="articles.html">Wellbeing</a>
+
+            <a href="for-man.html">For Men</a>
+
+            <a href="stories.html">Stories</a>
+
+            <a href="travel.html">Travel</a>
+
+        </div>
+
     </nav>
+
+
+    <!-- MAIN CONTENT -->
 
     <div class="container">
 
-        <!-- Page heading -->
+
+        <!-- PAGE HEADING -->
+
         <div class="page-intro">
+
             <h1>Colouring Books for Relaxation</h1>
+
         </div>
 
-        <!-- Free Book -->
+
+        <!-- FREE COLOURING PAGES -->
+
         <div class="book-section">
 
             <img
@@ -173,23 +408,30 @@
                 loading="lazy">
 
             <div class="book-details">
+
                 <h2>Free Mind</h2>
 
                 <p>
-                    This book contains six free colouring pages from book "Happy".
-                     For quiet evenings and creative moments.
+                    This little book contains six free colouring pages
+                    from Happy: Emotional Colouring.
+                    For quiet evenings and creative moments.
                 </p>
 
                 <a
                     href="https://github.com/mayaeya/easeyouranxiety/raw/main/images/Free%20Mind.pdf"
                     class="buy-button">
+
                     Download Free Colouring Pages
+
                 </a>
+
             </div>
 
         </div>
 
-        <!-- First Book -->
+
+        <!-- FIRST BOOK -->
+
         <div class="book-section">
 
             <img
@@ -199,11 +441,12 @@
                 loading="lazy">
 
             <div class="book-details">
+
                 <h2>Happy: Emotional Colouring</h2>
 
                 <p>
                     A combination of self-help writing, journaling
-                    and colouring pages to slow down, and explore your emotions.
+                    and colouring pages to slow down and explore your emotions.
                 </p>
 
                 <a
@@ -211,13 +454,18 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="buy-button">
+
                     Buy on Amazon
+
                 </a>
+
             </div>
 
         </div>
 
-        <!-- Second Book -->
+
+        <!-- SECOND BOOK -->
+
         <div class="book-section">
 
             <img
@@ -227,13 +475,17 @@
                 loading="lazy">
 
             <div class="book-details">
+
                 <h2>
-                    From Shadows to Colors:<br>
+                    From Shadows to Colors:
+                    <br>
                     A Therapeutic Coloring Experience
                 </h2>
 
                 <p>
-                    Colouring book to ease anxiety and stress. It starts with simple lines and gradually takes you to mindful drawing what helps reconnect with yourself.
+                    A colouring book to ease anxiety and stress.
+                    It starts with simple lines and gradually introduces
+                    mindful drawing to help reconnect with yourself.
                 </p>
 
                 <a
@@ -241,17 +493,27 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="buy-button">
+
                     Buy on Amazon
+
                 </a>
+
             </div>
 
         </div>
 
     </div>
 
-    <footer style="background-color: navy; color: white; text-align: center; padding: 15px; font-size: 14px;">
-        This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        This website is built and maintained with love by volunteers,
+        sharing real experiences and support for mental wellness.
+
     </footer>
+
 
 </body>
 </html>
