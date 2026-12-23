@@ -1,127 +1,272 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SEO META TAGS -->
-<title>A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night | Maya Eya</title>
-<meta name="title" content="A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night | Maya Eya" />
-<meta name="description" content="After weeks of anxiety, I found peace in a simple moment: warm almond milk, a Christmas-scented candle, and the gentle smell of a summer night. A little bit of hygge in July." />
-<meta name="keywords" content="anxiety relief, hygge, summer night calm, calming moments, mental health, stress relief, mindful living, self help blog" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night" />
-<meta property="og:description" content="Discover how a quiet summer evening, warm drink, and Christmas candle helped ease anxiety and bring a sense of hygge." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
+
+    <!-- SEO META TAGS -->
+    <title>A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night | Maya Eya</title>
+    <meta name="title" content="A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night | Maya Eya">
+    <meta name="description" content="After weeks of anxiety, I found peace in a simple moment: warm almond milk, a Christmas-scented candle, and the gentle smell of a summer night. A little bit of hygge in July.">
+    <meta name="keywords" content="anxiety relief, hygge, summer night calm, calming moments, mental health, stress relief, mindful living, self help blog">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/stories/christmas%20scented%20july%20by%20maya%20eya">
+
+    <meta property="og:title" content="A Christmas-Scented July – Finding Calm and Hygge on a Warm Summer Night">
+    <meta property="og:description" content="Discover how a quiet summer evening, warm drink, and Christmas candle helped ease anxiety and bring a sense of hygge.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/stories/christmas%20scented%20july%20by%20maya%20eya">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-  .article-image {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  margin: 20px 0;
-  display: block;
-}
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-post {
+            text-align: left;
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            margin-top: 0;
+            line-height: 1.3;
+        }
+
+        .article-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a> 
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
     <div class="container">
-<div class="blog-post">
-    <h2>A Christmas-Scented July</h2>
-    <em>by Maya Eya</em></p>
+        <div class="blog-post">
 
-    <p>Some moments don’t need fixing.</p>
-    <p>They just need noticing.</p>
-    <p>It’s July — a warm night 🌙 no rush, no chaos. For the first time in weeks, my anxiety finally loosened its grip. I didn’t do anything grand. I just let the day be quiet. 🤫</p>
-    <p>Now I’m sitting here, warm almond milk with honey and cinnamon in my cup — my favourite drink, simple and calming. ☕ The candle next to me smells like Christmas. 🎅 Yes, in July. And no, I don’t care. It’s my little rebellion. A reminder of peace, home, magic.</p>
-    <p>There’s a mix in the air: cinnamon, candle and that warm summer night smell drifting through the open window. You know the one — soft, still, full of feeling. It slips into the room like a memory, blending with the candle scent and turning the whole space into something sacred. 🧘‍♀️</p>
-    <p>My cat 🐈‍⬛ is curled up on my blanket like the world is perfectly safe. Soft chillout music 🎶 is finally playing after a months of silence — something gentle and beachy 🏖️ and somehow, everything feels softer.</p>
-    <p>It’s not about big healing. It’s not a “perfect routine.”</p>
-    <p>It’s just me… being here.</p>
-    <p>And that, sometimes, is more than enough.</p>
-    <p>Call it rest. Call it peace. ☮️ Or maybe just call it hygge.</p>
-</div>
+            <h1>A Christmas-Scented July</h1>
+
+            <p><em>by Maya Eya</em></p>
+
+            <p>Some moments don’t need fixing.</p>
+
+            <p>They just need noticing.</p>
+
+            <p>It’s July — a warm night 🌙 no rush, no chaos. For the first time in weeks, my anxiety finally loosened its grip. I didn’t do anything grand. I just let the day be quiet. 🤫</p>
+
+            <p>Now I’m sitting here, warm almond milk with honey and cinnamon in my cup — my favourite drink, simple and calming. ☕ The candle next to me smells like Christmas. 🎅 Yes, in July. And no, I don’t care. It’s my little rebellion. A reminder of peace, home, magic.</p>
+
+            <p>There’s a mix in the air: cinnamon, candle and that warm summer night smell drifting through the open window. You know the one — soft, still, full of feeling. It slips into the room like a memory, blending with the candle scent and turning the whole space into something sacred. 🧘‍♀️</p>
+
+            <p>My cat 🐈‍⬛ is curled up on my blanket like the world is perfectly safe. Soft chillout music 🎶 is finally playing after months of silence — something gentle and beachy 🏖️ and somehow, everything feels softer.</p>
+
+            <p>It’s not about big healing. It’s not a “perfect routine.”</p>
+
+            <p>It’s just me… being here.</p>
+
+            <p>And that, sometimes, is more than enough.</p>
+
+            <p>Call it rest. Call it peace. ☮️ Or maybe just call it hygge.</p>
+
+        </div>
+    </div>
+
 </body>
 </html>
