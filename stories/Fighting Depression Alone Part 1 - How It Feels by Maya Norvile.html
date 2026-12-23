@@ -1,121 +1,256 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- SEO META TAGS -->
-<title>Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle | Maya Eya</title>
-<meta name="title" content="Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle | Maya Eya" />
-<meta name="description" content="In the opening chapter of her raw series, Maya Eya shares what it’s truly like to battle depression in silence. A deeply personal story of pain, survival, and quiet strength." />
-<meta name="keywords" content="fighting depression alone, personal depression story, how depression feels, depression without support, silent struggle, solo depression journey, surviving depression, emotional healing, Maya Eya" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle" />
-<meta property="og:description" content="Maya opens up about the invisible weight of depression—sharing the honest, lonely moments that many face but few speak about." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META TAGS -->
+    <title>Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle | Maya Eya</title>
+    <meta name="title" content="Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle | Maya Eya">
+    <meta name="description" content="In the opening chapter of her raw series, Maya Eya shares what it’s truly like to battle depression in silence. A deeply personal story of pain, survival, and quiet strength.">
+    <meta name="keywords" content="fighting depression alone, personal depression story, how depression feels, depression without support, silent struggle, solo depression journey, surviving depression, emotional healing, Maya Eya">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/stories/fighting%20depression%20alone%20part%201%20-%20how%20it%20feels%20by%20maya%20norvile">
+
+    <meta property="og:title" content="Fighting Depression Alone: Part 1 – A Personal Story of Silent Struggle">
+    <meta property="og:description" content="Maya opens up about the invisible weight of depression—sharing the honest, lonely moments that many face but few speak about.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/stories/fighting%20depression%20alone%20part%201%20-%20how%20it%20feels%20by%20maya%20norvile">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-post {
+            text-align: left;
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            margin-top: 0;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a> 
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
     <div class="container">
-<div class="blog-post">
-    <h2>Fighting Depression Alone: Part 1 – How It Feels</h2>
-  <em>by Maya Eya</em></p>
+        <div class="blog-post">
 
-<p>I remember when it all started. I used to love elegance, enjoy being surrounded by people and have a lot of friends. I travelled, enjoyed nights out. My life was full of happy moments. But then, everything changed.</p>
+            <h1>Fighting Depression Alone: Part 1 – How It Feels</h1>
 
-<p>Depression just took my life. I wanted to hide from the world. Months passed, and my life became smaller and smaller. I lost almost everything that had once made me who I was. But the hardest thing was losing myself. I felt like a ghost, simply passing through days. I couldn't find comfort in the things I used to love. Even looking after myself felt like a huge challenge. I couldn't understand what was happening to me. I couldn't recognise that I had depression. Back then, I knew very little about it. I only knew that something was wrong with me.</p>
+            <p><em>by Maya Eya</em></p>
 
-<p>Depression had changed me completely. The cheerful person who loved life, excitement and adventure seemed to have disappeared. I barely recognised the person I had become. I did not realise I was depressed. I was confused. I just felt emotionally exhausted, disconnected from myself, and uncomfortable in my own life. My world, once full of light, felt dark and empty.</p>
+            <p>I remember when it all started. I used to love elegance, enjoy being surrounded by people and have a lot of friends. I travelled, enjoyed nights out. My life was full of happy moments. But then, everything changed.</p>
 
-<p>My fight against depression began slowly. I received help from the NHS and emotional support workers, but things didn't improve. I was prescribed medication, but it didn't seem to help. Every day felt like a struggle, even when it came to getting out of bed. The medication left me feeling numb.</p>
+            <p>Depression just took my life. I wanted to hide from the world. Months passed, and my life became smaller and smaller. I lost almost everything that had once made me who I was. But the hardest thing was losing myself. I felt like a ghost, simply passing through days. I couldn't find comfort in the things I used to love. Even looking after myself felt like a huge challenge. I couldn't understand what was happening to me. I couldn't recognise that I had depression. Back then, I knew very little about it. I only knew that something was wrong with me.</p>
 
-<p>The support workers tried to help me, offering advice and ways to cope. I knew they wanted to help, but their words felt distant. It was difficult to take anything in. I felt as if I was fighting a battle nobody else could see.</p>
+            <p>Depression had changed me completely. The cheerful person who loved life, excitement and adventure seemed to have disappeared. I barely recognised the person I had become. I did not realise I was depressed. I was confused. I just felt emotionally exhausted, disconnected from myself, and uncomfortable in my own life. My world, once full of light, felt dark and empty.</p>
 
-<p>Despite receiving help, my depression remained. Every day was difficult, and find a small reason to feel good was impossible. I felt as though I was drowning, struggling to find my way through a world that had become dark and unfamiliar.</p>
+            <p>My fight against depression began slowly. I received help from the NHS and emotional support workers, but things didn't improve. I was prescribed medication, but it didn't seem to help. Every day felt like a struggle, even when it came to getting out of bed. The medication left me feeling numb.</p>
+
+            <p>The support workers tried to help me, offering advice and ways to cope. I knew they wanted to help, but their words felt distant. It was difficult to take anything in. I felt as if I was fighting a battle nobody else could see.</p>
+
+            <p>Despite receiving help, my depression remained. Every day was difficult, and finding a small reason to feel good was impossible. I felt as though I was drowning, struggling to find my way through a world that had become dark and unfamiliar.</p>
+
+        </div>
+    </div>
 
 </body>
 </html>
