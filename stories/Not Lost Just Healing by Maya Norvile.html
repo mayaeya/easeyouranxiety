@@ -1,124 +1,279 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SEO META TAGS -->
-<title>Not Lost, Just Healing – My Honest Story of Overcoming Depression | Maya Eya</title>
-<meta name="title" content="Not Lost, Just Healing – My Honest Story of Overcoming Depression | Maya Eya" />
-<meta name="description" content="A deeply personal and honest journey through depression—how I found light in the darkest times, rebuilt myself, and discovered hope, joy, and healing." />
-<meta name="keywords" content="healing from depression, overcoming depression story, personal mental health journey, depression recovery, hope after depression, mental health healing, finding joy after depression" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Not Lost, Just Healing – My Honest Story of Overcoming Depression" />
-<meta property="og:description" content="From darkness to light—read Maya’s personal journey of healing from depression and finding hope again." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
-<style>
+
+    <!-- SEO META TAGS -->
+    <title>Not Lost, Just Healing – My Honest Story of Overcoming Depression | Maya Eya</title>
+    <meta name="title" content="Not Lost, Just Healing – My Honest Story of Overcoming Depression | Maya Eya">
+    <meta name="description" content="A deeply personal and honest journey through depression—how I found light in the darkest times, rebuilt myself, and discovered hope, joy, and healing.">
+    <meta name="keywords" content="healing from depression, overcoming depression story, personal mental health journey, depression recovery, hope after depression, mental health healing, finding joy after depression">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Not Lost, Just Healing – My Honest Story of Overcoming Depression">
+    <meta property="og:description" content="From darkness to light—read Maya’s personal journey of healing from depression and finding hope again.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/stories/not%20lost%20just%20healing%20by%20maya%20norvile">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-}
-
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        /* NAVIGATION */
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        /* ARTICLE */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .blog-post {
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            font-size: 28px;
+            line-height: 1.3;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 23px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a>  
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
-    <div class="container">
-</header>
-    <div class="blog-post">
-  <h2>Fighting Depression Alone Part: 5 - Not Lost Just Healing</h2>
-        <em>by Maya Eya</em></p>
+    <!-- ARTICLE CONTENT -->
+    <main class="container">
+        <article class="blog-post">
 
-<p>Healing from depression is not a straight road. It’s messy, slow, and deeply personal. 🌞 These days, I smile more. I laugh with my friends. I feel the sun on my face, and I enjoy it. I can go for a walk and feel… okay. Sometimes even happy.</p>
-<p>But it wasn’t always like this.</p>
-<p>There was a time when I couldn’t feel anything at all. A time when I didn’t even realise I had depression. I just thought something was wrong with me. I felt heavy, tired, and lost. I didn’t understand myself. I couldn’t see what was happening inside me.</p>
-<p>When I read the things I wrote back then, during my darkest days, I feel two things. First—I feel sad. 😔 Sad that I had to feel that much pain. That I ever believed those dark thoughts. But second—I feel thankful. 🌿 Because I don’t feel that way anymore.</p>
-<p>There was a time I couldn’t speak to people properly. I couldn’t connect. No joy, no interest in life. I felt like I didn’t matter. Like nobody cared about me. I believed the world would be better without me. That I wasn’t needed, or loved. I just wanted everything to stop.</p>
-<p>I wanted to get rid of all those feelings. That pressure on my chest. That darkness in my head. I wanted to die.</p>
-<p>But now… things are different.</p>
-<p>Even if I still have bad days sometimes, I also have good days. And that is the biggest difference.</p>
-<p>I can feel joy again. I can laugh. I can talk with people and feel connection. I can see the beauty in small things—like the sun, a candle, a kind word. 🕯️☀️</p>
-<p>I’m not fully healed yet. But I’m healing. 💛</p>
-<p>Depression took a few years of my life. But it didn’t take all of me. I’m still here. I’m stronger now. And I truly believe that one day, I’ll be fully okay.</p>
-<p>That day is on the way. 🌈</p>
-<p>And today… I’m smiling. 😊</p>
+            <h1>Fighting Depression Alone Part: 5 - Not Lost Just Healing</h1>
+
+            <em class="author">by Maya Eya</em>
+
+            <p>Healing from depression is not a straight road. It’s messy, slow, and deeply personal. 🌞 These days, I smile more. I laugh with my friends. I feel the sun on my face, and I enjoy it. I can go for a walk and feel… okay. Sometimes even happy.</p>
+
+            <p>But it wasn’t always like this.</p>
+
+            <p>There was a time when I couldn’t feel anything at all. A time when I didn’t even realise I had depression. I just thought something was wrong with me. I felt heavy, tired, and lost. I didn’t understand myself. I couldn’t see what was happening inside me.</p>
+
+            <p>When I read the things I wrote back then, during my darkest days, I feel two things. First—I feel sad. 😔 Sad that I had to feel that much pain. That I ever believed those dark thoughts. But second—I feel thankful. 🌿 Because I don’t feel that way anymore.</p>
+
+            <p>There was a time I couldn’t speak to people properly. I couldn’t connect. No joy, no interest in life. I felt like I didn’t matter. Like nobody cared about me. I felt deeply disconnected from the world around me.</p>
+
+            <p>I wanted to get rid of all those feelings. That pressure on my chest. That darkness in my head.</p>
+
+            <p>But now… things are different.</p>
+
+            <p>Even if I still have bad days sometimes, I also have good days. And that is the biggest difference.</p>
+
+            <p>I can feel joy again. I can laugh. I can talk with people and feel connection. I can see the beauty in small things—like the sun, a candle, a kind word. 🕯️☀️</p>
+
+            <p>I’m not fully healed yet. But I’m healing. 💛</p>
+
+            <p>Depression took a few years of my life. But it didn’t take all of me. I’m still here. I’m stronger now. And I truly believe that one day, I’ll be fully okay.</p>
+
+            <p>That day is on the way. 🌈</p>
+
+            <p>And today… I’m smiling. 😊</p>
+
+        </article>
+    </main>
 
 </body>
 </html>
