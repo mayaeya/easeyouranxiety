@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,15 +6,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO META TAGS -->
-<title>Ease Your Anxiety – A Space for Wellbeing and Living Well</title>
-<meta name="title" content="Ease Your Anxiety – A Space for Wellbeing and Living Well" />
-<meta name="description" content="Discover human-written articles, real photographs taken by people, showing real places, real moments and real people, articles written by human authors, sharing their own thoughts, knowledge and 
-    ideas on mental wellbeing, anxiety, personal growth and mindful living. A quiet, social-media and commercial pressure and advertising free space for new ideas and everyday inspiration." />  
+  <title>Ease Your Anxiety – A Space for Wellbeing and Living Well</title>
+  <meta name="title" content="Ease Your Anxiety – A Space for Wellbeing and Living Well" />
+  <meta name="description" content="Discover human-written articles and real photographs, sharing thoughts, knowledge and ideas on mental wellbeing, anxiety, personal growth and mindful living. A quiet space free from social-media pressure and advertising." />
   <meta name="author" content="Maya Eya" />
   <meta name="robots" content="index, follow" />
 
+  <!-- OPEN GRAPH -->
   <meta property="og:title" content="Ease Your Anxiety – Breathe Easier. Live Calmer." />
-  <meta property="og:description" content="Calming self-help resources, anxiety support, and relaxing tools to help you breathe easier and live calmer." />
+  <meta property="og:description" content="Human-written articles, real photographs and ideas on mental wellbeing, anxiety, personal growth and mindful living." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://easeyouranxiety.co.uk" />
   <meta property="og:site_name" content="Ease Your Anxiety" />
@@ -25,6 +26,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="1200" />
 
+  <!-- PWA -->
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -41,35 +43,125 @@
     body {
       margin: 0;
       padding: 0;
-      max-width: 100%;
       width: 100%;
+      max-width: 100%;
       min-height: 100vh;
       overflow-x: hidden;
       font-family: Arial, sans-serif;
       background-color: #FFF5F3;
     }
 
+    /* MAIN NAVIGATION */
+
     nav {
       background-color: navy;
-      padding: 10px;
       width: 100%;
-      display: flex;
-      justify-content: center;
-      gap: 5px;
-      flex-wrap: nowrap;
+      box-sizing: border-box;
+      padding: 12px 12px 10px;
       position: fixed;
       top: 0;
       left: 0;
       z-index: 1000;
     }
 
-    nav a {
+    .nav-main {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .nav-main a {
       color: white;
       text-decoration: none;
-      padding: 5px 10px;
       font-size: 14px;
+      font-weight: bold;
       white-space: nowrap;
     }
+
+    .nav-home {
+      justify-self: start;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-home svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .nav-heading {
+      justify-self: center;
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .nav-books {
+      justify-self: end;
+    }
+
+    .nav-connector {
+      height: 17px;
+      width: 1px;
+      background: white;
+      margin: 0 auto;
+    }
+
+    .nav-categories {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+      position: relative;
+      padding-top: 15px;
+    }
+
+    .nav-categories::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12.5%;
+      right: 12.5%;
+      height: 1px;
+      background: white;
+    }
+
+    .nav-categories a {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f3cde5;
+      color: navy;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 9px 2px;
+      border-radius: 8px;
+      white-space: nowrap;
+      box-sizing: border-box;
+    }
+
+    .nav-categories a::before {
+      content: "↓";
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 15px;
+      font-weight: normal;
+      height: 17px;
+      line-height: 17px;
+    }
+
+    .nav-categories a:hover {
+      background: #eab8d8;
+    }
+
+    /* HEADER AND LOGO */
 
     header {
       background-color: #FFF5F3;
@@ -77,198 +169,30 @@
       text-align: center;
       padding: 1em 0;
       width: 100%;
-      margin-top: 40px;
+      margin-top: 112px;
     }
 
-    .most-popular-title {
-      font-size: 24px;
-      color: navy;
-      text-align: left;
-      width: 100%;
-      padding-left: 30px;
-      margin-top: 40px;
-    }
-
-    .most-read-container {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-      padding-left: 30px;
-      align-items: flex-start;
-      margin-bottom: 40px;
-    }
-
-    .article-box {
-      width: 90%;
-      max-width: 400px;
-      background: #FFF5F3;
-      display: flex;
-      align-items: center;
-      padding: 10px;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    }
-
-    .article-image {
-      width: 70px;
-      height: 90px;
-      border-radius: 15%;
-      object-fit: cover;
-      margin-right: 15px;
-      flex-shrink: 0;
-    }
-
-    .article-text {
-      flex: 1;
-      text-align: left;
-      min-width: 0;
-    }
-
-    .article-text h2 {
-      font-size: 16px;
-      margin: 0;
-    }
-
-    .article-text a {
-      color: navy;
-      text-decoration: none;
-      font-size: 12px;
-    }
-
-    .read-more-btn {
-      display: inline-block;
-      background-color: #f8cde3;
-      color: #880e4f;
-      border: 1px solid #d48aad;
-      padding: 10px 20px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-      margin-top: 10px;
-      font-size: 14px;
-      transition: background-color 0.3s ease;
-    }
-
-    .read-more-btn:hover {
-      background-color: hotpink;
-      color: black;
-    }
-
-    /* BACKGROUND AREA: articles and Email Us only */
-    .home-background {
-      width: 100%;
-      background-image: url('images/home.jpg');
-      background-size: cover;
-      background-position: center top;
-      background-repeat: no-repeat;
-    }
-
-    .home-content {
-      width: 100%;
-      background: transparent;
-      padding-top: 1px;
-    }
-
-    .contact-footer {
-      background-color: #FFF5F3;
-      color: #5a2a6b;
-      text-align: center;
-      padding: 20px;
-      width: 100%;
-    }
-
-    .contact-footer a {
-      color: purple;
-      text-decoration: underline;
-    }
-
-    /* MEET OUR TEAM SECTION */
-    .team-area {
-      background-color: #FFF5F3;
-      width: 100%;
-      padding: 35px 30px;
-      box-sizing: border-box;
-    }
-
-    .meet-our-team {
-      text-align: center;
-      color: navy;
-      font-size: 28px;
-      margin: 0 0 25px;
-    }
-
-    .meet-team-container {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    /* Wide team cards with portrait photos */
-    .meet-team-container .article-box {
-      width: 100%;
-      max-width: 1200px;
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      padding: 20px;
-      margin: 0 auto;
-      background-color: #fffafa;
-      min-height: 200px;
-    }
-
-    .meet-team-container .article-image {
-      width: 180px;
-      height: 230px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 15px;
-      margin-right: 0;
-      flex-shrink: 0;
-    }
-
-    .meet-team-container .article-text {
-      flex: 1;
-      text-align: left;
-    }
-
-    .meet-team-container .article-text h2 {
-      color: #5a2a6b;
-      font-size: 21px;
-      margin: 0 0 10px;
-    }
-
-    .meet-team-container .article-text p {
-      line-height: 1.5;
-      margin: 8px 0;
-    }
-
-    .bottom-footer {
-      background-color: navy;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      width: 100%;
-      font-size: 14px;
-    }
-
-    .bottom-footer p {
-      margin: 0 0 10px;
-    }
-
-    .bottom-footer span {
-      font-size: 12px;
-      color: #ccc;
-    }
-
-    /* LOGO AND APP INSTALL BUTTON */
     .logo-container {
       width: 100%;
       text-align: center;
       margin-top: 5px;
       margin-bottom: 0;
+    }
+
+    .install-action-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .install-action-row > a {
+      display: flex;
+      flex: 0 0 110px;
+      width: 110px;
+      height: 110px;
+      align-items: center;
+      justify-content: center;
     }
 
     .eya-logo {
@@ -288,25 +212,7 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     }
 
-    .install-action-row {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .install-action-row > a {
-      display: flex;
-      flex: 0 0 110px;
-      width: 110px;
-      height: 110px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .install-action-row > a .eya-logo {
-      max-width: 100%;
-    }
+    /* APP INSTALL TILE */
 
     .home-install-tile {
       box-sizing: border-box;
@@ -382,19 +288,235 @@
       font-size: 13px;
     }
 
+    /* HOME PAGE ARTICLES */
+
+    .home-background {
+      width: 100%;
+      background-image: url('images/home.jpg');
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+    }
+
+    .home-content {
+      width: 100%;
+      background: transparent;
+      padding-top: 1px;
+    }
+
+    .most-popular-title {
+      font-size: 24px;
+      color: navy;
+      text-align: left;
+      width: 100%;
+      padding-left: 30px;
+      margin-top: 40px;
+    }
+
+    .most-read-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-left: 30px;
+      padding-right: 30px;
+      align-items: flex-start;
+      margin-bottom: 40px;
+    }
+
+    .article-box {
+      width: 90%;
+      max-width: 400px;
+      background: #FFF5F3;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .article-image {
+      width: 70px;
+      height: 90px;
+      border-radius: 15%;
+      object-fit: cover;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+
+    .article-text {
+      flex: 1;
+      text-align: left;
+      min-width: 0;
+    }
+
+    .article-text h2 {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .article-text a {
+      color: navy;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .read-more-btn {
+      display: inline-block;
+      background-color: #f8cde3;
+      color: #880e4f;
+      border: 1px solid #d48aad;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+      font-size: 14px;
+      transition: background-color 0.3s ease;
+    }
+
+    .read-more-btn:hover {
+      background-color: hotpink;
+      color: black;
+    }
+
+    /* EMAIL SECTION */
+
+    .contact-footer {
+      background-color: #FFF5F3;
+      color: #5a2a6b;
+      text-align: center;
+      padding: 20px;
+      width: 100%;
+    }
+
+    .contact-footer p {
+      font-size: 14px;
+      color: #5a2a6b;
+      font-weight: normal;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .contact-footer a {
+      color: purple;
+      text-decoration: underline;
+    }
+
+    /* SHORT INTRODUCTION */
+
+    .team-area {
+      background-color: #FFF5F3;
+      width: 100%;
+      padding: 30px 20px;
+    }
+
+    .meet-our-team {
+      text-align: center;
+      color: navy;
+      font-size: 23px;
+      margin: 0 0 20px;
+    }
+
+    .meet-team-container {
+      width: 100%;
+      max-width: 850px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .meet-team-container .article-box {
+      width: 100%;
+      max-width: 850px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 18px;
+      margin: 0 auto;
+      background-color: #fffafa;
+      box-shadow: 0 2px 7px rgba(0, 0, 0, 0.12);
+    }
+
+    .meet-team-container .article-image {
+      width: 110px;
+      height: 135px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 12px;
+      margin-right: 0;
+      flex-shrink: 0;
+    }
+
+    .meet-team-container .article-text {
+      flex: 1;
+      text-align: left;
+    }
+
+    .meet-team-container .article-text h2 {
+      color: #5a2a6b;
+      font-size: 19px;
+      margin: 0 0 10px;
+    }
+
+    .meet-team-container .article-text p {
+      line-height: 1.5;
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .meet-team-container .article-text small {
+      display: block;
+      font-size: 11px;
+      line-height: 1.4;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    /* FOOTER */
+
+    .bottom-footer {
+      background-color: navy;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .bottom-footer p {
+      margin: 0 0 10px;
+      line-height: 1.5;
+    }
+
+    .bottom-footer span {
+      font-size: 12px;
+      color: #ccc;
+    }
+
     /* MOBILE LAYOUT */
+
     @media (max-width: 600px) {
       nav {
-        flex-wrap: wrap;
-        font-size: 12px;
+        padding: 10px 8px;
       }
 
-      nav a {
-        padding: 5px 8px;
+      .nav-main a,
+      .nav-heading {
+        font-size: 13px;
+      }
+
+      .nav-categories {
+        gap: 4px;
+      }
+
+      .nav-categories a {
+        font-size: 11px;
+        padding: 8px 1px;
       }
 
       header {
-        margin-top: 40px;
+        margin-top: 105px;
       }
 
       .most-popular-title {
@@ -421,20 +543,16 @@
       }
 
       .meet-team-container .article-image {
-        width: 105px;
-        height: 145px;
+        width: 95px;
+        height: 120px;
       }
 
       .meet-team-container .article-text h2 {
-        font-size: 18px;
+        font-size: 17px;
       }
 
       .meet-team-container .article-text p {
-        font-size: 14px;
-      }
-
-      .install-action-row {
-        gap: 8px;
+        font-size: 13px;
       }
 
       [data-pwa-caption],
@@ -445,7 +563,11 @@
       }
     }
 
-    @media (max-width: 340px) {
+    @media (max-width: 350px) {
+      .nav-categories a {
+        font-size: 10px;
+      }
+
       .meet-team-container .article-box {
         align-items: flex-start;
         gap: 10px;
@@ -453,11 +575,11 @@
 
       .meet-team-container .article-image {
         width: 85px;
-        height: 120px;
+        height: 110px;
       }
 
       .meet-team-container .article-text p {
-        font-size: 13px;
+        font-size: 12px;
       }
     }
 
@@ -474,6 +596,7 @@
 
       .eya-logo {
         width: 94px;
+        height: 94px;
       }
 
       .home-install-tile {
@@ -494,100 +617,156 @@
 </head>
 
 <body>
-  <!-- Navigation -->
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="articles.html">Articles</a>
-    <a href="stories.html">Stories</a>
-    <a href="team.html">Team</a>
-    <a href="book.html">Books</a>
+
+  <!-- MAIN NAVIGATION -->
+
+  <nav aria-label="Main navigation">
+    <div class="nav-main">
+      <a href="index.html" class="nav-home" aria-label="Home" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="m3 10 9-7 9 7"/>
+          <path d="M5 9v12h14V9"/>
+          <path d="M9 21v-7h6v7"/>
+        </svg>
+      </a>
+
+      <span class="nav-heading">ARTICLES</span>
+
+      <a href="book.html" class="nav-books">BOOKS</a>
+    </div>
+
+    <div class="nav-connector"></div>
+
+    <div class="nav-categories">
+      <a href="articles.html">Wellbeing</a>
+      <a href="for-man.html">For Men</a>
+      <a href="stories.html">Stories</a>
+      <a href="travel.html">Travel</a>
+    </div>
   </nav>
 
-  <!-- Header -->
+  <!-- HEADER AND LOGO -->
+
   <header>
     <div class="logo-container">
       <div class="install-action-row" role="group" aria-label="About and app installation">
+
         <a href="articles/Why-Maya-World.html">
-          <img src="images/eya-logo.png" alt="EYA Logo" class="eya-logo" />
+          <img src="images/eya-logo.png" alt="Ease Your Anxiety logo" class="eya-logo" />
         </a>
 
-        <button class="home-install-tile" type="button" data-pwa-install aria-describedby="pwa-install-caption">
+        <button class="home-install-tile"
+                type="button"
+                data-pwa-install
+                aria-describedby="pwa-install-caption">
+
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 3v11"></path>
             <path d="m7.5 9.5 4.5 4.5 4.5-4.5"></path>
             <path d="M5 17v3h14v-3"></path>
           </svg>
+
           <span class="home-install-label">Get the App</span>
-          <span class="home-install-description" id="pwa-install-caption">Install our free app for easier access.</span>
+          <span class="home-install-description" id="pwa-install-caption">
+            Install our free app for easier access.
+          </span>
         </button>
+
       </div>
     </div>
   </header>
 
-  <!-- Background photograph ends after Email Us -->
+  <!-- BACKGROUND PHOTOGRAPH AND ARTICLES -->
+
   <div class="home-background">
 
     <main class="home-content">
-      <!-- Most Favourite Articles -->
-      <h2 class="most-popular-title">Readers' Most Favourite</h2>
+
+      <h2 class="most-popular-title">Readers' Favourites</h2>
 
       <div class="most-read-container">
 
-       <div class="article-box">
-          <img src="images/old-church-interior-sacred-architecture-1.jpg" alt="Old church interior with sacred architecture" class="article-image" />
+        <div class="article-box">
+          <img src="images/old-church-interior-sacred-architecture-1.jpg"
+               alt="Old church interior with sacred architecture"
+               class="article-image" />
+
           <div class="article-text">
             <h2>The Quiet Power of Old Churches</h2>
-            <a href="articles/The Quiet Power of Old Churches How Sacred Architecture Affects Our Mental Health by Hema Kusk (Žiedūnė) & Maya Norvile.html" class="read-more-btn">Read More</a>
+            <a href="articles/The Quiet Power of Old Churches How Sacred Architecture Affects Our Mental Health by Hema Kusk (Žiedūnė) & Maya Norvile.html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
-        
+
         <div class="article-box">
-          <img src="images/instant-calm-anxiety-hacks.jpg" alt="Instant calm breathing exercise, tea and candle" class="article-image" />
+          <img src="images/instant-calm-anxiety-hacks.jpg"
+               alt="Instant calm breathing exercise, tea and candle"
+               class="article-image" />
+
           <div class="article-text">
             <h2>13 Fast Anxiety Hacks When Nothing Else Works</h2>
-            <a href="articles/Instant Calm 13 Fast Anxiety Hacks When Nothing Else Works by Maya Norvile.html" class="read-more-btn">Read More</a>
+            <a href="articles/Instant Calm 13 Fast Anxiety Hacks When Nothing Else Works by Maya Norvile.html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
-        
+
         <div class="article-box">
-          <img src="images/after-breakup.jpeg" alt="Article about What Men Feel After a Breakup" class="article-image" />
+          <img src="images/after-breakup.jpeg"
+               alt="Article about what men feel after a breakup"
+               class="article-image" />
+
           <div class="article-text">
             <h2>What Men Feel After a Breakup</h2>
-            <a href="articles/What-Men-Really-Feel-Part-1-What-Men-Feel-After-a-Breakup.html" class="read-more-btn">Read More</a>
+            <a href="articles/What-Men-Really-Feel-Part-1-What-Men-Feel-After-a-Breakup.html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
 
-                <div class="article-box">
-          <img src="images/safe-in-loving-arms.JPG" alt="Two women holding hands and sharing a warm moment of connection outdoors." class="article-image" />
+        <div class="article-box">
+          <img src="images/safe-in-loving-arms.JPG"
+               alt="Two women holding hands and sharing a warm moment of connection outdoors"
+               class="article-image" />
+
           <div class="article-text">
             <h2>Finding Freedom in the Power of Voice</h2>
-            <a href="stories/Finding Freedom in the Power of Voice A Journey from Silence to Strength by Hema Kusk (Žiedūnė).html" class="read-more-btn">Read More</a>
+            <a href="stories/Finding Freedom in the Power of Voice A Journey from Silence to Strength by Hema Kusk (Žiedūnė).html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
-        
+
         <div class="article-box">
-          <img src="images/rockfeller-christmas-tree.jpg" alt="Rockfeller christmas tree, New York, USA" class="article-image" />
+          <img src="images/rockfeller-christmas-tree.jpg"
+               alt="Rockefeller Christmas tree in New York, USA"
+               class="article-image" />
+
           <div class="article-text">
             <h2>The Loneliness Nobody Sees</h2>
-            <a href="articles/what-men-really-feel-part-2-the-loneliness-nobody-sees.html" class="read-more-btn">Read More</a>
+            <a href="articles/what-men-really-feel-part-2-the-loneliness-nobody-sees.html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
 
         <div class="article-box">
-          <img src="images/emotional-shoping.jpg" alt="Article about emotional shoping" class="article-image" />
+          <img src="images/emotional-shoping.jpg"
+               alt="Article about emotional shopping"
+               class="article-image" />
+
           <div class="article-text">
             <h2>Buying Comfort During Depression</h2>
-            <a href="stories/buying-comfort-during-depression.html" class="read-more-btn">Read More</a>
+            <a href="stories/buying-comfort-during-depression.html"
+               class="read-more-btn">Read More</a>
           </div>
         </div>
-
 
       </div>
     </main>
 
-    <!-- Email Us section -->
+    <!-- EMAIL US SECTION -->
+
     <div class="contact-footer">
-      <p style="font-size: 14px; color: #5a2a6b; font-weight: normal;">
+      <p>
         Want us to write about something you're going through?<br />
         Or share your story?<br />
         <a href="mailto:helloeaseyouranxiety@gmail.com" class="read-more-btn">Email Us</a>
@@ -595,46 +774,70 @@
     </div>
 
   </div>
-  <!-- End of background photograph area -->
+
+  <!-- SHORT INTRODUCTION -->
 
   <footer>
-    <!-- Meet Our Team: separate pink section -->
+
     <section class="team-area">
-      <h2 class="meet-our-team"></h2>  <!-- Meet Our Team: will add later when all moved -->
+      <h2 class="meet-our-team">A Little About the Founder</h2>
 
       <div class="meet-team-container">
 
-        <!-- Copy this article-box to add another team member -->
         <div class="article-box">
-          <img src="images/maya.jpg" alt="Maya Eya portrait photo" class="article-image" />
+
+          <img src="images/maya.jpg"
+               alt="Maya Eya portrait photo"
+               class="article-image" />
 
           <div class="article-text">
-<h2>Maya Eya <span style="font-weight: normal; font-size: 18px;">Founder &amp; Writer</span></h2>
+
+            <h2>
+              Maya Eya
+              <span style="font-weight: normal; font-size: 16px;">
+                Founder &amp; Writer
+              </span>
+            </h2>
+
             <p>
-My writing explores mental wellbeing, personal growth and relationship between our surroundings and everyday experiences. 
-              I am interested in how things we experience and world around us shape our thoughts, feelings and quality of life.<br>
-Currently I am improving my writing through Creative Writing studies at University of Cambridge. </p>
-<small><strong> Photo:</strong>  Photographer: Alanta · Makeup: Meida· Peterborough, UK</small>
+              My writing explores mental wellbeing, personal growth and the relationship between our surroundings and everyday experiences.
+              I am interested in how the things we experience and the world around us shape our thoughts, feelings and quality of life.
+              Currently I am improving my writing through Creative Writing studies at the University of Cambridge.
             </p>
+
+            <small>
+              <strong>Photo:</strong> Photographer: Alanta · Makeup: Meida · Peterborough, UK
+            </small>
+
           </div>
         </div>
-
-        <!-- Add future team-member cards here, using the same structure. -->
 
       </div>
     </section>
 
-    <!-- Blue footer -->
+    <!-- BLUE FOOTER -->
+
     <div class="bottom-footer">
-      <p>This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.</p>
-      <span>© 2023–<span id="year"></span> Ease Your Anxiety. All rights reserved.</span>
+      <p>
+        This website is built and maintained with love by volunteers, sharing real experiences and support for mental wellness.
+      </p>
+
+      <span>
+        © 2023–<span id="year"></span> Ease Your Anxiety. All rights reserved.
+      </span>
     </div>
+
   </footer>
 
+  <!-- PWA INSTALL SCRIPT -->
+
   <script src="/pwa-install.js" defer></script>
+
+  <!-- AUTOMATIC COPYRIGHT YEAR -->
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+
 </body>
 </html>
