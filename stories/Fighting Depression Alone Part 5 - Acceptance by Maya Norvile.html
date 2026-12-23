@@ -1,119 +1,258 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SEO META TAGS -->
-<title>Fighting Depression Alone: Part 3 – Finding Acceptance | Maya Eya</title>
-<meta name="title" content="Fighting Depression Alone: Part 3 – Finding Acceptance | Maya Eya" />
-<meta name="description" content="In this turning point chapter, Maya Eya shares how accepting her depression—through tears and pain—became the beginning of real healing. A moment of truth, help, and hope." />
-<meta name="keywords" content="accepting depression, depression recovery, asking for help, emotional healing, mental health story, beginning of healing, depression acceptance, Maya Eya, fighting depression alone" />
-<meta name="author" content="Maya Eya" />
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Fighting Depression Alone: Part 3 – Finding Acceptance" />
-<meta property="og:description" content="Through hopeless tears and quiet strength, Maya opens up about how accepting her depression led her to seek help—and start to heal." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
-<style>
+
+    <!-- SEO META TAGS -->
+    <title>Fighting Depression Alone: Part 3 – Finding Acceptance | Maya Eya</title>
+    <meta name="title" content="Fighting Depression Alone: Part 3 – Finding Acceptance | Maya Eya">
+    <meta name="description" content="In this turning point chapter, Maya Eya shares how accepting her depression—through tears and pain—became the beginning of real healing. A moment of truth, help, and hope.">
+    <meta name="keywords" content="accepting depression, depression recovery, asking for help, emotional healing, mental health story, beginning of healing, depression acceptance, Maya Eya, fighting depression alone">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/stories/fighting%20depression%20alone%20part%205%20-%20acceptance%20by%20maya%20norvile">
+
+    <meta property="og:title" content="Fighting Depression Alone: Part 3 – Finding Acceptance">
+    <meta property="og:description" content="Through hopeless tears and quiet strength, Maya opens up about how accepting her depression led her to seek help—and start to heal.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/stories/fighting%20depression%20alone%20part%205%20-%20acceptance%20by%20maya%20norvile">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-        }
-       nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
-
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
-            text-align: left;
-        }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
-        }
-        .article-list a {
-            display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
+            background-color: #E6E6FA;
             color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        nav {
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
+
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-post {
+            line-height: 1.7;
+        }
+
+        .blog-post h1 {
+            color: #222;
+            line-height: 1.3;
+            margin-top: 0;
+        }
+
+        .blog-post p {
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 25px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a>  
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
     <div class="container">
-<div class="blog-post">
-    <h2>Fighting Depression Alone: Part 3 - Acceptance</h2>
-    <em>by Maya Eya</em></p>
- 
-<p>I can't remember how many months passed before I finally accepted that I was not ok. There were days when getting out of bed felt impossible. Nights when sleep wouldn't come, leaving me with my thoughts and sadness. Moments when I wondered if I would ever feel okay again. I felt hopeless and exhausted.</p>
+        <article class="blog-post">
 
-<p>I was sitting on my bed early that morning. I needed to shower, get dressed and drive to the office, but I simply couldn't move. It was the day I finally reached my limit. My chest felt tight, and breathing difficult. All I could do was sit there, unable to find the strength for another day.</p>
+            <h1>Fighting Depression Alone: Part 3 - Acceptance</h1>
 
-<p>There were so many tears. I cried in the shower, in my car and in bed at night. The pain never seemed to leave me. It was always there, following me wherever I went. It was during those darkest moments that I realised I had to accept what was happening to me. I also had to understand that asking for help was something I needed to do if I wanted to get better.</p>
+            <p><em>by Maya Eya</em></p>
 
-<p>The thought that I couldn't live like this forever settled in. The night before I finally accepted my situation was sleepless, even with medication. The day before had been awful. My boss had bullied me at work, laughing at my anxiety and saying it was just an excuse used by lazy people. She genuinely believed that if you were physically healthy, you couldn't have any real problems. On top of that, my ex had blackmailed me again, making situation even worse.</p>
+            <p>I can't remember how many months passed before I finally accepted that I was not ok. There were days when getting out of bed felt impossible. Nights when sleep wouldn't come, leaving me with my thoughts and sadness. Moments when I wondered if I would ever feel okay again. I felt hopeless and exhausted.</p>
 
-<p>I called my GP and asked for a sick note. I finally asked for help. I was referred to a therapist. Again... Acceptance didn't happen overnight. It was a slow process. But I began to see a little light in the darkness. Accepting that I am not ok and I need help gave me a chance to take back my life. Now at least I knew I wasn't facing everything alone anymore.</p>
+            <p>I was sitting on my bed early that morning. I needed to shower, get dressed and drive to the office, but I simply couldn't move. It was the day I finally reached my limit. My chest felt tight, and breathing difficult. All I could do was sit there, unable to find the strength for another day.</p>
 
-</div>
+            <p>There were so many tears. I cried in the shower, in my car and in bed at night. The pain never seemed to leave me. It was always there, following me wherever I went. It was during those darkest moments that I realised I had to accept what was happening to me. I also had to understand that asking for help was something I needed to do if I wanted to get better.</p>
+
+            <p>The thought that I couldn't live like this forever settled in. The night before I finally accepted my situation was sleepless, even with medication. The day before had been awful. My boss had bullied me at work, laughing at my anxiety and saying it was just an excuse used by lazy people. She genuinely believed that if you were physically healthy, you couldn't have any real problems. On top of that, my ex had blackmailed me again, making situation even worse.</p>
+
+            <p>I called my GP and asked for a sick note. I finally asked for help. I was referred to a therapist. Again... Acceptance didn't happen overnight. It was a slow process. But I began to see a little light in the darkness. Accepting that I am not ok and I need help gave me a chance to take back my life. Now at least I knew I wasn't facing everything alone anymore.</p>
+
+        </article>
+    </div>
+
 </body>
 </html>
