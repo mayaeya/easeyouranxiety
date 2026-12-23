@@ -1,159 +1,340 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <!-- SEO META TAGS -->
-<title>When Cold Days Freeze the Mood | Maya Eya</title>
-<meta name="title" content="When Cold Days Freeze the Mood | Maya Eya" />
-<meta name="description" content="Cold, rainy days can weigh on your heart. Maya Eya shares gentle ways to stay emotionally warm—using scents, soft rituals, and slow moments to lift your mood when the weather feels heavy." />
-<meta name="keywords" content="cold weather depression, rainy day mood, seasonal sadness, cozy mental health tips, candles and calm, tea and comfort, Maya Eya, mood and weather, anxiety in winter, self-soothing rituals" />
-<meta name="author" content="Maya Eya" />
-<meta property="og:title" content="When Cold Days Freeze the Mood" />
-<meta property="og:description" content="Maya offers soul-warming tips for those grey, cold days—small comforts to help your heart feel less heavy." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://easeyouranxiety.co.uk" />
-<meta property="og:site_name" content="Ease Your Anxiety" />
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META TAGS -->
+    <title>When Cold Days Freeze the Mood | Maya Eya</title>
+    <meta name="title" content="When Cold Days Freeze the Mood | Maya Eya">
+    <meta name="description" content="Cold, rainy days can weigh on your heart. Maya Eya shares gentle ways to stay emotionally warm—using scents, soft rituals, and slow moments to lift your mood when the weather feels heavy.">
+    <meta name="keywords" content="cold weather depression, rainy day mood, seasonal sadness, cozy mental health tips, candles and calm, tea and comfort, Maya Eya, mood and weather, anxiety in winter, self-soothing rituals">
+    <meta name="author" content="Maya Eya">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://easeyouranxiety.co.uk/articles/when%20cold%20days%20freeze%20the%20mood%20by%20maya%20norvile">
+
+    <meta property="og:title" content="When Cold Days Freeze the Mood">
+    <meta property="og:description" content="Maya offers soul-warming tips for those grey, cold days—small comforts to help your heart feel less heavy.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://easeyouranxiety.co.uk/articles/when%20cold%20days%20freeze%20the%20mood%20by%20maya%20norvile">
+    <meta property="og:site_name" content="Ease Your Anxiety">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#000080">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #E6E6FA;
+            color: #333;
         }
+
         nav {
-    background-color: navy;
-    padding: 10px;
-    width: 100vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    gap: 5px; /* Reduce space between links */
-    flex-wrap: nowrap; /* Prevents links from jumping to a new line */
-}
+            background-color: navy;
+            width: 100%;
+            padding: 12px 12px 10px;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px; /* Smaller padding */
-    font-size: 14px; /* Smaller text */
-    white-space: nowrap; /* Prevents words from breaking */
-}
+        .nav-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
 
-  .article-image {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  margin: 20px 0;
-  display: block;
-}
-  
-/* Mobile Fix */
-@media (max-width: 600px) {
-    nav {
-        flex-wrap: wrap; /* Only allow wrapping if absolutely needed */
-        font-size: 12px; /* Even smaller font for small screens */
-    }
-    
-    nav a {
-        padding: 5px 8px; /* Even smaller padding */
-    }
-}
+        .nav-main a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nav-home {
+            justify-self: start;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-home svg {
+            width: 21px;
+            height: 21px;
+        }
+
+        .nav-heading {
+            justify-self: center;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-books {
+            justify-self: end;
+        }
+
+        .nav-connector {
+            height: 17px;
+            width: 1px;
+            background: white;
+            margin: 0 auto;
+        }
+
+        .nav-categories {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px;
+            position: relative;
+            padding-top: 15px;
+        }
+
+        .nav-categories::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12.5%;
+            right: 12.5%;
+            height: 1px;
+            background: white;
+        }
+
+        .nav-categories a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f3cde5;
+            color: navy;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 9px 2px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-categories a::before {
+            content: "↓";
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 15px;
+            font-weight: normal;
+            height: 17px;
+            line-height: 17px;
+        }
+
+        .nav-categories a:hover {
+            background: #eab8d8;
+        }
 
         .container {
             width: 80%;
-            margin: auto;
+            max-width: 1000px;
+            margin: 20px auto;
             background: white;
-            padding: 20px;
+            padding: 25px;
             border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-post {
+            line-height: 1.7;
             text-align: left;
         }
-        .article-list {
-            text-align: left;
-            max-width: 500px;
-            margin: auto;
+
+        .blog-post h1 {
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #222;
         }
-        .article-list a {
+
+        .article-title {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .pinterest-link {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .pinterest-link img {
+            width: 28px;
+            height: auto;
+        }
+
+        .article-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
             display: block;
-            padding: 10px;
-            background: white;
-            margin: 10px 0;
-            border-radius: 5px;
-            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
-            text-decoration: none;
-            color: #333;
         }
-        .article-list a:hover {
-            background-color: #ddd;
+
+        .photo-credit {
+            display: block;
+            margin-top: 4px;
+        }
+
+        .blog-post p {
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 10px 8px;
+            }
+
+            .nav-main a,
+            .nav-heading {
+                font-size: 13px;
+            }
+
+            .nav-categories {
+                gap: 4px;
+            }
+
+            .nav-categories a {
+                font-size: 11px;
+                padding: 8px 1px;
+            }
+
+            .container {
+                width: 94%;
+                padding: 18px;
+            }
+
+            .blog-post h1 {
+                font-size: 23px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .nav-categories a {
+                font-size: 10px;
+            }
         }
     </style>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Ease Your Anxiety" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#000080" />
 </head>
+
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="../index.html">Home</a>  
-        <a href="../articles.html">Articles</a>  
-        <a href="../stories.html">Stories</a> 
-        <a href="../team.html">Team</a> 
-        <a href="../book.html">Books</a>
+    <nav aria-label="Main navigation">
+        <div class="nav-main">
+            <a href="../index.html" class="nav-home" aria-label="Home" title="Home">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-7h6v7"/>
+                </svg>
+            </a>
+
+            <span class="nav-heading">ARTICLES</span>
+
+            <a href="../book.html" class="nav-books">BOOKS</a>
+        </div>
+
+        <div class="nav-connector"></div>
+
+        <div class="nav-categories">
+            <a href="../articles.html">Wellbeing</a>
+            <a href="../for-man.html">For Men</a>
+            <a href="../stories.html">Stories</a>
+            <a href="../travel.html">Travel</a>
+        </div>
     </nav>
 
     <div class="container">
+        <div class="blog-post">
 
-<div class="blog-post">
-    <h1>When Cold Days Freeze the Mood
-       <a href="https://uk.pinterest.com/pin/1126674031829058941/" 
-target="_blank" 
-rel="noopener noreferrer">
-<img src="../images/pinterest-icon.png" 
-alt="View this article on Pinterest" 
-width="28">
-</a>
-    </h1>
-<em>by Maya Eya</em>
-      <br>
-<small><strong>Photo:</strong> Photographer: Maya Eya · Copenhagen, Denmark</small>
-       <img src="../images/winter-cozy-tea-fireplace.jpg" 
-     alt="cup of warm tea by fireplace feeling calm in winter" 
-     class="article-image"> 
-<p>Today was one of those cold, rainy spring days. You know, when it’s supposed to be getting warmer, but instead it feels like November. Heating is already off, but the chill is still in the air. 
-  I was cold for most of the day — not just my body, but my mood too. My body felt shrunked and tight, and everything inside felt heavy. 
-  Cold makes it hard to think clearly. Hard to feel like doing anything.</p>
-<p>Usually I light candles to bring warmth to the room, but today... my candles were finished. I felt a bit better after a long hot shower. 
-  Now, I’m all wrapped up in my woolen blanket, sitting with a warm tea☕, and listening to the beautiful sound of heavy rain knocking on my window. 
-  That’s the only good thing about this weather — the rain sound is peaceful and calming. Like the sky is singing softly to you.</p>
-<p>If you’ve ever felt sad or low on cold days — you're not alone. The body gets tense, the house feels unfriendly, and the mind follows. 
-  It can be really hard to stay positive or motivated when you're cold and can’t warm up.</p>
-<p>But there are little things that help:</p>
-<p>🕯 Candles – Not just for light. They bring warmth, softness, and sometimes a beautiful scent. I’ll definitely buy more soon.</p>
-<p>🧣 Woolen socks + blanket – My absolute must-haves. They feel like a hug when I need one most.</p>
-<p>🫖 Hot drinks – A cup of tea, herbal infusion, or plant milk with cinnamon… warms you from the inside and lifts the mood.</p>
-<p>🧡 Cinnamon incense or essential oil – So cozy! It smells like warmth. Just lighting one stick can change the whole atmosphere.</p>
-<p>🎧 Rain sounds – If you’re lucky like me, and the rain is real — just listen. If not, there are apps and YouTube. It’s calming and gives that cozy mood even without warmth.</p>
-<p>🧼 Hot shower or bath – A must on freezing days. Not just for the body, but for the soul.</p>
-<p>🍪 Snacks – Something warm or sweet (even a warm banana with cinnamon!). Just something that brings you joy.</p>
-<p>🌤 Let the light in – Open your curtains, even if the sky is grey. Natural light can help your brain feel better.</p>
-<p>Cold can make everything feel harder — even simple things. So give yourself a break on days like this. 
-  If you're moving slower, feel more emotional or just tired... it’s okay. You’re not lazy. You’re just cold, and your body is trying its best.</p>
-<p><strong>❄️ My Cold Day Survival Kit:</strong></p>
-<p>Here are the things I keep around to survive cold, rainy, heater-less days:</p>
-<p>1. Woolen socks (non-negotiable!).</p>
-<p>2. Soft woolen blanket.</p>
-<p>3. Candles (preferably cinnamon or vanilla).</p>
-<p>4. Hot tea — like my green tea with orange peel + a spoon of honey. 🍊🍯</p>
-<p>5. Long hot shower.</p>
-<p><strong>Sending warmth through the screen to anyone who needs it today.🫂☕🕯️🌧️🧣💛</strong></p>
-  </div>
-</div>
+            <h1 class="article-title">
+                When Cold Days Freeze the Mood
+
+                <a href="https://uk.pinterest.com/pin/1126674031829058941/"
+                   class="pinterest-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <img src="../images/pinterest-icon.png"
+                         alt="View this article on Pinterest">
+                </a>
+            </h1>
+
+            <p><em>by Maya Eya</em></p>
+
+            <small class="photo-credit">
+                <strong>Photo:</strong> Photographer: Maya Eya · Copenhagen, Denmark
+            </small>
+
+            <img src="../images/winter-cozy-tea-fireplace.jpg"
+                 alt="Cup of warm tea by a fireplace, creating a cosy winter atmosphere"
+                 class="article-image">
+
+            <p>Today was one of those cold, rainy spring days. You know, when it’s supposed to be getting warmer, but instead it feels like November. Heating is already off, but the chill is still in the air. I was cold for most of the day — not just my body, but my mood too. My body felt shrunken and tight, and everything inside felt heavy. Cold makes it hard to think clearly. Hard to feel like doing anything.</p>
+
+            <p>Usually I light candles to bring warmth to the room, but today... my candles were finished. I felt a bit better after a long hot shower. Now, I’m all wrapped up in my woollen blanket, sitting with a warm tea ☕, and listening to the beautiful sound of heavy rain knocking on my window. That’s the only good thing about this weather — the rain sound is peaceful and calming. Like the sky is singing softly to you.</p>
+
+            <p>If you’ve ever felt sad or low on cold days — you're not alone. The body gets tense, the house feels unfriendly, and the mind follows. It can be really hard to stay positive or motivated when you're cold and can’t warm up.</p>
+
+            <p>But there are little things that help:</p>
+
+            <p>🕯 Candles – Not just for light. They bring warmth, softness, and sometimes a beautiful scent. I’ll definitely buy more soon.</p>
+
+            <p>🧣 Woollen socks + blanket – My absolute must-haves. They feel like a hug when I need one most.</p>
+
+            <p>🫖 Hot drinks – A cup of tea, herbal infusion, or plant milk with cinnamon… warms you from the inside and lifts the mood.</p>
+
+            <p>🧡 Cinnamon incense or essential oil – So cozy! It smells like warmth. Just lighting one stick can change the whole atmosphere.</p>
+
+            <p>🎧 Rain sounds – If you’re lucky like me, and the rain is real — just listen. If not, there are apps and YouTube. It’s calming and gives that cozy mood even without warmth.</p>
+
+            <p>🧼 Hot shower or bath – A must on freezing days. Not just for the body, but for the soul.</p>
+
+            <p>🍪 Snacks – Something warm or sweet (even a warm banana with cinnamon!). Just something that brings you joy.</p>
+
+            <p>🌤 Let the light in – Open your curtains, even if the sky is grey. Natural light can help your brain feel better.</p>
+
+            <p>Cold can make everything feel harder — even simple things. So give yourself a break on days like this. If you're moving slower, feel more emotional or just tired... it’s okay. You’re not lazy. You’re just cold, and your body is trying its best.</p>
+
+            <p><strong>❄️ My Cold Day Survival Kit:</strong></p>
+
+            <p>Here are the things I keep around to survive cold, rainy, heater-less days:</p>
+
+            <p>1. Woollen socks (non-negotiable!).</p>
+
+            <p>2. Soft woollen blanket.</p>
+
+            <p>3. Candles (preferably cinnamon or vanilla).</p>
+
+            <p>4. Hot tea — like my green tea with orange peel + a spoon of honey. 🍊🍯</p>
+
+            <p>5. Long hot shower.</p>
+
+            <p><strong>Sending warmth through the screen to anyone who needs it today. 🫂☕🕯️🌧️🧣💛</strong></p>
+
+        </div>
+    </div>
 
 </body>
 </html>
